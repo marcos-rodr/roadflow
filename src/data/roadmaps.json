@@ -1,0 +1,2994 @@
+{
+  "version": "1.0.0",
+  "source": "livro.pdf (roadmap.sh)",
+  "tracks": [
+    {
+      "id": "frontend",
+      "slug": "frontend",
+      "name": "Desenvolvimento Front-end",
+      "shortTag": "FRONT-END",
+      "description": "Trilha completa de desenvolvimento Front-end: fundamentos da web, HTML, CSS, JavaScript, frameworks, ferramentas de build, testes, segurança, SSR, PWAs e APIs do navegador.",
+      "color": "#7C2AE8",
+      "notes": [
+        "Observação sobre CSS: recomenda-se também estudar CSS-in-JS, CSS Modules e Styled Components, além de explorar soluções como Panda CSS, Shadcn UI, Mantine e similares."
+      ],
+      "stages": [
+        {
+          "id": "fe-s1",
+          "order": 1,
+          "title": "Internet"
+        },
+        {
+          "id": "fe-s2",
+          "order": 2,
+          "title": "HTML"
+        },
+        {
+          "id": "fe-s3",
+          "order": 3,
+          "title": "CSS"
+        },
+        {
+          "id": "fe-s4",
+          "order": 4,
+          "title": "JavaScript"
+        },
+        {
+          "id": "fe-s5",
+          "order": 5,
+          "title": "Version Control & VCS"
+        },
+        {
+          "id": "fe-s6",
+          "order": 6,
+          "title": "Package Managers"
+        },
+        {
+          "id": "fe-s7",
+          "order": 7,
+          "title": "Pick a Framework"
+        },
+        {
+          "id": "fe-s8",
+          "order": 8,
+          "title": "Writing / Arch. / Prep. CSS"
+        },
+        {
+          "id": "fe-s9",
+          "order": 9,
+          "title": "Build Tools"
+        },
+        {
+          "id": "fe-s10",
+          "order": 10,
+          "title": "Testing"
+        },
+        {
+          "id": "fe-s11",
+          "order": 11,
+          "title": "Security & Auth"
+        },
+        {
+          "id": "fe-s12",
+          "order": 12,
+          "title": "Web Comp. & TypeScript"
+        },
+        {
+          "id": "fe-s13",
+          "order": 13,
+          "title": "SSR & GraphQL"
+        },
+        {
+          "id": "fe-s14",
+          "order": 14,
+          "title": "SSG, PWAs & Mobile"
+        },
+        {
+          "id": "fe-s15",
+          "order": 15,
+          "title": "Performance Best Practices",
+          "highlight": true
+        },
+        {
+          "id": "fe-s16",
+          "order": 16,
+          "title": "Desktop Apps"
+        },
+        {
+          "id": "fe-s17",
+          "order": 17,
+          "title": "Browser APIs"
+        },
+        {
+          "id": "fe-s18",
+          "order": 18,
+          "title": "TypeScript / Node.js / Fullstack",
+          "highlight": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "fe-b1-internet",
+          "title": "Internet",
+          "tableRef": "Tabela 1",
+          "stageId": "fe-s1",
+          "topics": [
+            {
+              "id": "fe-internet-1",
+              "title": "How does the internet work?",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-internet-2",
+              "title": "What is HTTP?",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-internet-3",
+              "title": "What is Domain Name?",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-internet-4",
+              "title": "What is hosting?",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-internet-5",
+              "title": "DNS and how it works?",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-internet-6",
+              "title": "Browsers and how they work?",
+              "classification": "Recomendado"
+            }
+          ]
+        },
+        {
+          "id": "fe-b1-html",
+          "title": "HTML",
+          "tableRef": "Tabela 1",
+          "stageId": "fe-s2",
+          "topics": [
+            {
+              "id": "fe-html-1",
+              "title": "Learn the basics",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-html-2",
+              "title": "Writing Semantic HTML",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-html-3",
+              "title": "Forms and Validations",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-html-4",
+              "title": "Accessibility",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-html-5",
+              "title": "SEO Basics",
+              "classification": "Ordem Livre"
+            }
+          ]
+        },
+        {
+          "id": "fe-b1-css",
+          "title": "CSS",
+          "tableRef": "Tabela 1",
+          "stageId": "fe-s3",
+          "topics": [
+            {
+              "id": "fe-css-1",
+              "title": "Learn the basics",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-css-2",
+              "title": "Making Layouts",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Flexbox",
+                "CSS Grid",
+                "Positioning"
+              ]
+            },
+            {
+              "id": "fe-css-3",
+              "title": "Responsive Design",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Media Queries",
+                "Fluid Units",
+                "Mobile-First"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fe-b1-js",
+          "title": "JavaScript",
+          "tableRef": "Tabela 1",
+          "stageId": "fe-s4",
+          "topics": [
+            {
+              "id": "fe-js-1",
+              "title": "Learn the Basics",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-js-2",
+              "title": "Learn DOM Manipulation",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-js-3",
+              "title": "Fetch API / Ajax (XHR)",
+              "classification": "Recomendado"
+            }
+          ]
+        },
+        {
+          "id": "fe-b2-vcs",
+          "title": "Version Control Systems",
+          "tableRef": "Tabela 2",
+          "stageId": "fe-s5",
+          "topics": [
+            {
+              "id": "fe-vcs-1",
+              "title": "Git",
+              "classification": "Recomendado"
+            }
+          ]
+        },
+        {
+          "id": "fe-b2-vcshost",
+          "title": "VCS Hosting",
+          "tableRef": "Tabela 2",
+          "stageId": "fe-s5",
+          "topics": [
+            {
+              "id": "fe-vcshost-1",
+              "title": "GitHub",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-vcshost-2",
+              "title": "GitLab",
+              "classification": "Alternativa"
+            },
+            {
+              "id": "fe-vcshost-3",
+              "title": "Bitbucket",
+              "classification": "Alternativa"
+            }
+          ]
+        },
+        {
+          "id": "fe-b2-pkg",
+          "title": "Package Managers",
+          "tableRef": "Tabela 2",
+          "stageId": "fe-s6",
+          "topics": [
+            {
+              "id": "fe-pkg-1",
+              "title": "npm",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-pkg-2",
+              "title": "pnpm",
+              "classification": "Alternativa"
+            },
+            {
+              "id": "fe-pkg-3",
+              "title": "yarn",
+              "classification": "Alternativa"
+            }
+          ]
+        },
+        {
+          "id": "fe-b2-fw",
+          "title": "Pick a Framework",
+          "tableRef": "Tabela 2",
+          "stageId": "fe-s7",
+          "topics": [
+            {
+              "id": "fe-fw-1",
+              "title": "React",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-fw-2",
+              "title": "Vue.js",
+              "classification": "Alternativa"
+            },
+            {
+              "id": "fe-fw-3",
+              "title": "Angular",
+              "classification": "Alternativa"
+            },
+            {
+              "id": "fe-fw-4",
+              "title": "Svelte",
+              "classification": "Alternativa"
+            },
+            {
+              "id": "fe-fw-5",
+              "title": "Solid JS",
+              "classification": "Alternativa"
+            },
+            {
+              "id": "fe-fw-6",
+              "title": "Qwik",
+              "classification": "Alternativa"
+            }
+          ]
+        },
+        {
+          "id": "fe-b3-wcss",
+          "title": "Writing CSS",
+          "tableRef": "Tabela 3",
+          "stageId": "fe-s8",
+          "note": "Também recomendado: CSS-in-JS, CSS Modules, Styled Components, Panda CSS, Shadcn UI e Mantine.",
+          "topics": [
+            {
+              "id": "fe-wcss-1",
+              "title": "Tailwind",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Utility-first",
+                "Responsive variants",
+                "Dark mode"
+              ]
+            },
+            {
+              "id": "fe-wcss-2",
+              "title": "CSS-in-JS / Modules / UI Kits",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "CSS-in-JS",
+                "CSS Modules",
+                "Styled Components",
+                "Panda CSS",
+                "Shadcn UI",
+                "Mantine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fe-b3-cssarch",
+          "title": "CSS Architecture",
+          "tableRef": "Tabela 3",
+          "stageId": "fe-s8",
+          "topics": [
+            {
+              "id": "fe-cssarch-1",
+              "title": "BEM",
+              "classification": "Ordem Livre"
+            }
+          ]
+        },
+        {
+          "id": "fe-b3-cssprep",
+          "title": "CSS Preprocessors",
+          "tableRef": "Tabela 3",
+          "stageId": "fe-s8",
+          "topics": [
+            {
+              "id": "fe-cssprep-1",
+              "title": "Sass",
+              "classification": "Ordem Livre"
+            },
+            {
+              "id": "fe-cssprep-2",
+              "title": "PostCSS",
+              "classification": "Ordem Livre"
+            }
+          ]
+        },
+        {
+          "id": "fe-b3-lint",
+          "title": "Build Tools — Linters & Formatters",
+          "tableRef": "Tabela 3",
+          "stageId": "fe-s9",
+          "topics": [
+            {
+              "id": "fe-lint-1",
+              "title": "Prettier",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-lint-2",
+              "title": "ESLint",
+              "classification": "Recomendado"
+            }
+          ]
+        },
+        {
+          "id": "fe-b3-bundlers",
+          "title": "Build Tools — Module Bundlers",
+          "tableRef": "Tabela 3",
+          "stageId": "fe-s9",
+          "topics": [
+            {
+              "id": "fe-bund-1",
+              "title": "Vite",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-bund-2",
+              "title": "esbuild",
+              "classification": "Ordem Livre"
+            },
+            {
+              "id": "fe-bund-3",
+              "title": "SWC",
+              "classification": "Ordem Livre"
+            },
+            {
+              "id": "fe-bund-4",
+              "title": "Webpack",
+              "classification": "Alternativa"
+            },
+            {
+              "id": "fe-bund-5",
+              "title": "Rollup",
+              "classification": "Alternativa"
+            },
+            {
+              "id": "fe-bund-6",
+              "title": "Parcel",
+              "classification": "Alternativa"
+            }
+          ]
+        },
+        {
+          "id": "fe-b4-testing",
+          "title": "Testing",
+          "tableRef": "Tabela 4",
+          "stageId": "fe-s10",
+          "topics": [
+            {
+              "id": "fe-test-1",
+              "title": "Vitest",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-test-2",
+              "title": "Jest",
+              "classification": "Ordem Livre"
+            },
+            {
+              "id": "fe-test-3",
+              "title": "Playwright",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-test-4",
+              "title": "Cypress",
+              "classification": "Alternativa"
+            }
+          ]
+        },
+        {
+          "id": "fe-b4-sec",
+          "title": "Web Security Basics",
+          "tableRef": "Tabela 4",
+          "stageId": "fe-s11",
+          "topics": [
+            {
+              "id": "fe-sec-1",
+              "title": "CORS",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-sec-2",
+              "title": "HTTPS",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-sec-3",
+              "title": "Content Security Policy",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-sec-4",
+              "title": "OWASP Security Risks",
+              "classification": "Recomendado"
+            }
+          ]
+        },
+        {
+          "id": "fe-b4-auth",
+          "title": "Authentication Strategies",
+          "tableRef": "Tabela 4",
+          "stageId": "fe-s11",
+          "topics": [
+            {
+              "id": "fe-auth-1",
+              "title": "Authentication Strategies",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "JWT",
+                "OAuth",
+                "SSO",
+                "Basic Auth",
+                "Session Auth"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fe-b5-wc",
+          "title": "Web Components",
+          "tableRef": "Tabela 5",
+          "stageId": "fe-s12",
+          "topics": [
+            {
+              "id": "fe-wc-1",
+              "title": "HTML Templates",
+              "classification": "Ordem Livre"
+            },
+            {
+              "id": "fe-wc-2",
+              "title": "Custom Elements",
+              "classification": "Ordem Livre"
+            },
+            {
+              "id": "fe-wc-3",
+              "title": "Shadow DOM",
+              "classification": "Ordem Livre"
+            }
+          ]
+        },
+        {
+          "id": "fe-b5-ts",
+          "title": "Type Checkers",
+          "tableRef": "Tabela 5",
+          "stageId": "fe-s12",
+          "topics": [
+            {
+              "id": "fe-ts-1",
+              "title": "TypeScript",
+              "classification": "Recomendado"
+            }
+          ]
+        },
+        {
+          "id": "fe-b5-ssr",
+          "title": "SSR (Server-Side Rendering)",
+          "tableRef": "Tabela 5",
+          "stageId": "fe-s13",
+          "topics": [
+            {
+              "id": "fe-ssr-1",
+              "title": "React + Next.js",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-ssr-2",
+              "title": "React + Astro",
+              "classification": "Alternativa"
+            },
+            {
+              "id": "fe-ssr-3",
+              "title": "React + react-router",
+              "classification": "Alternativa"
+            },
+            {
+              "id": "fe-ssr-4",
+              "title": "Angular",
+              "classification": "Alternativa"
+            },
+            {
+              "id": "fe-ssr-5",
+              "title": "Vue.js + Nuxt.js",
+              "classification": "Alternativa"
+            },
+            {
+              "id": "fe-ssr-6",
+              "title": "Svelte + SvelteKit",
+              "classification": "Alternativa"
+            }
+          ]
+        },
+        {
+          "id": "fe-b5-gql",
+          "title": "GraphQL",
+          "tableRef": "Tabela 5",
+          "stageId": "fe-s13",
+          "topics": [
+            {
+              "id": "fe-gql-1",
+              "title": "Apollo",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-gql-2",
+              "title": "Relay Modern",
+              "classification": "Alternativa"
+            }
+          ]
+        },
+        {
+          "id": "fe-b6-ssg",
+          "title": "Static Site Generators",
+          "tableRef": "Tabela 6",
+          "stageId": "fe-s14",
+          "topics": [
+            {
+              "id": "fe-ssg-1",
+              "title": "Next.js",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-ssg-2",
+              "title": "Astro",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-ssg-3",
+              "title": "Vuepress",
+              "classification": "Alternativa"
+            },
+            {
+              "id": "fe-ssg-4",
+              "title": "Eleventy",
+              "classification": "Alternativa"
+            },
+            {
+              "id": "fe-ssg-5",
+              "title": "Nuxt.js",
+              "classification": "Alternativa"
+            }
+          ]
+        },
+        {
+          "id": "fe-b6-pwa",
+          "title": "PWAs",
+          "tableRef": "Tabela 6",
+          "stageId": "fe-s14",
+          "topics": [
+            {
+              "id": "fe-pwa-1",
+              "title": "Progressive Web Apps (conceito e aplicação)",
+              "classification": "Ordem Livre"
+            }
+          ]
+        },
+        {
+          "id": "fe-b6-mobile",
+          "title": "Mobile Apps",
+          "tableRef": "Tabela 6",
+          "stageId": "fe-s14",
+          "topics": [
+            {
+              "id": "fe-mob-1",
+              "title": "React Native",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-mob-2",
+              "title": "Flutter",
+              "classification": "Alternativa"
+            },
+            {
+              "id": "fe-mob-3",
+              "title": "Ionic",
+              "classification": "Alternativa"
+            }
+          ]
+        },
+        {
+          "id": "fe-b6-perf",
+          "title": "Measure & Improve Perf.",
+          "tableRef": "Tabela 6",
+          "stageId": "fe-s15",
+          "topics": [
+            {
+              "id": "fe-perf-1",
+              "title": "PRPL Pattern",
+              "classification": "Ordem Livre"
+            },
+            {
+              "id": "fe-perf-2",
+              "title": "RAIL Model",
+              "classification": "Ordem Livre"
+            },
+            {
+              "id": "fe-perf-3",
+              "title": "Performance Metrics",
+              "classification": "Ordem Livre"
+            },
+            {
+              "id": "fe-perf-4",
+              "title": "Using Lighthouse",
+              "classification": "Ordem Livre"
+            },
+            {
+              "id": "fe-perf-5",
+              "title": "Using DevTools",
+              "classification": "Ordem Livre"
+            },
+            {
+              "id": "fe-perf-6",
+              "title": "Performance Best Practices",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Boas práticas gerais de otimização Front-end"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fe-b6-desktop",
+          "title": "Desktop Apps",
+          "tableRef": "Tabela 6",
+          "stageId": "fe-s16",
+          "topics": [
+            {
+              "id": "fe-desk-1",
+              "title": "Electron",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-desk-2",
+              "title": "Tauri",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-desk-3",
+              "title": "Flutter",
+              "classification": "Alternativa"
+            }
+          ]
+        },
+        {
+          "id": "fe-b7-bapis",
+          "title": "Browser APIs",
+          "tableRef": "Tabela 7",
+          "stageId": "fe-s17",
+          "topics": [
+            {
+              "id": "fe-bapi-1",
+              "title": "Browser APIs",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Storage",
+                "Web Sockets",
+                "Server Sent Events",
+                "Service Workers",
+                "Location",
+                "Notifications",
+                "Device Orientation",
+                "Payments",
+                "Credentials"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fe-b7-next",
+          "title": "Continue Learning",
+          "tableRef": "Tabela 7",
+          "stageId": "fe-s18",
+          "topics": [
+            {
+              "id": "fe-next-1",
+              "title": "TypeScript",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-next-2",
+              "title": "Node.js",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "fe-next-3",
+              "title": "Fullstack",
+              "classification": "Recomendado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "slug": "backend",
+      "name": "Desenvolvimento Back-end",
+      "shortTag": "BACK-END",
+      "description": "Trilha completa de desenvolvimento Back-end: linguagens, bancos de dados relacionais e NoSQL, APIs, autenticação, cache, segurança, testes, arquitetura, conteinerização, mensageria e escalabilidade.",
+      "color": "#9333EA",
+      "notes": [
+        "Infraestrutura e Próximos Passos: recomenda-se consultar o DevOps Beginner Roadmap para aprofundar conhecimentos básicos de infraestrutura.",
+        "Observability: destaca-se o registro de métricas, logs e itens observáveis que auxiliam na depuração e resolução de problemas em produção."
+      ],
+      "stages": [
+        {
+          "id": "be-s1",
+          "order": 1,
+          "title": "Internet"
+        },
+        {
+          "id": "be-s2",
+          "order": 2,
+          "title": "Pick a Language"
+        },
+        {
+          "id": "be-s3",
+          "order": 3,
+          "title": "VCS & Repo Hosting"
+        },
+        {
+          "id": "be-s4",
+          "order": 4,
+          "title": "Relational Databases"
+        },
+        {
+          "id": "be-s5",
+          "order": 5,
+          "title": "Learn about APIs"
+        },
+        {
+          "id": "be-s6",
+          "order": 6,
+          "title": "Caching"
+        },
+        {
+          "id": "be-s7",
+          "order": 7,
+          "title": "Web Security"
+        },
+        {
+          "id": "be-s8",
+          "order": 8,
+          "title": "Testing"
+        },
+        {
+          "id": "be-s9",
+          "order": 9,
+          "title": "CI / CD"
+        },
+        {
+          "id": "be-s10",
+          "order": 10,
+          "title": "More about Databases"
+        },
+        {
+          "id": "be-s11",
+          "order": 11,
+          "title": "Scaling Databases"
+        },
+        {
+          "id": "be-s12",
+          "order": 12,
+          "title": "Software Design & Arch.",
+          "highlight": true
+        },
+        {
+          "id": "be-s13",
+          "order": 13,
+          "title": "Containerization vs Virt."
+        },
+        {
+          "id": "be-s14",
+          "order": 14,
+          "title": "Web Servers, Search & Brokers"
+        },
+        {
+          "id": "be-s15",
+          "order": 15,
+          "title": "Real-Time Data & GraphQL"
+        },
+        {
+          "id": "be-s16",
+          "order": 16,
+          "title": "NoSQL Databases"
+        },
+        {
+          "id": "be-s17",
+          "order": 17,
+          "title": "Infra & Building For Scale"
+        },
+        {
+          "id": "be-s18",
+          "order": 18,
+          "title": "DevOps / Full Stack",
+          "highlight": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "be-b8-internet",
+          "title": "Internet",
+          "tableRef": "Tabela 8",
+          "stageId": "be-s1",
+          "topics": [
+            {
+              "id": "be-net-1",
+              "title": "Fundamentos da Internet",
+              "classification": "Recomendado",
+              "subtopics": [
+                "How does the internet work?",
+                "What is HTTP?",
+                "What is Domain Name?",
+                "What is hosting?",
+                "DNS and how it works?",
+                "Browsers and how they work?"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "be-b8-lang",
+          "title": "Pick a Language",
+          "tableRef": "Tabela 8",
+          "stageId": "be-s2",
+          "topics": [
+            {
+              "id": "be-lang-1",
+              "title": "JavaScript, Go, Python",
+              "classification": "Recomendado",
+              "subtopics": [
+                "JavaScript (Node.js)",
+                "Go",
+                "Python"
+              ]
+            },
+            {
+              "id": "be-lang-2",
+              "title": "Ruby, Java, C#, PHP, Rust",
+              "classification": "Alternativa",
+              "subtopics": [
+                "Ruby",
+                "Java",
+                "C#",
+                "PHP",
+                "Rust"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "be-b8-vcs",
+          "title": "Version Control & Repo Hosting",
+          "tableRef": "Tabela 8",
+          "stageId": "be-s3",
+          "topics": [
+            {
+              "id": "be-vcs-1",
+              "title": "Git",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "be-vcs-2",
+              "title": "GitHub",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "be-vcs-3",
+              "title": "GitLab / Bitbucket",
+              "classification": "Alternativa",
+              "subtopics": [
+                "GitLab",
+                "Bitbucket"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "be-b9-rdb",
+          "title": "Relational Databases",
+          "tableRef": "Tabela 9",
+          "stageId": "be-s4",
+          "topics": [
+            {
+              "id": "be-rdb-1",
+              "title": "PostgreSQL",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "be-rdb-2",
+              "title": "Outros Bancos Relacionais",
+              "classification": "Alternativa",
+              "subtopics": [
+                "MySQL",
+                "MariaDB",
+                "MS SQL",
+                "Oracle",
+                "SQLite"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "be-b9-apis",
+          "title": "Learn about APIs",
+          "tableRef": "Tabela 9",
+          "stageId": "be-s5",
+          "topics": [
+            {
+              "id": "be-api-1",
+              "title": "REST & JSON APIs",
+              "classification": "Recomendado",
+              "subtopics": [
+                "REST",
+                "JSON APIs"
+              ]
+            },
+            {
+              "id": "be-api-2",
+              "title": "Padrões e Protocolos Adicionais",
+              "classification": "Ordem Livre",
+              "subtopics": [
+                "HATEOAS",
+                "Open API Specs",
+                "SOAP",
+                "gRPC",
+                "GraphQL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "be-b9-auth",
+          "title": "Authentication",
+          "tableRef": "Tabela 9",
+          "stageId": "be-s5",
+          "topics": [
+            {
+              "id": "be-auth-1",
+              "title": "Estratégias Principais",
+              "classification": "Recomendado",
+              "subtopics": [
+                "JWT",
+                "OAuth",
+                "Basic Authentication",
+                "Token Authentication",
+                "Cookie Based Auth"
+              ]
+            },
+            {
+              "id": "be-auth-2",
+              "title": "OpenID & SAML",
+              "classification": "Ordem Livre",
+              "subtopics": [
+                "OpenID",
+                "SAML"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "be-b10-cache",
+          "title": "Caching",
+          "tableRef": "Tabela 10",
+          "stageId": "be-s6",
+          "topics": [
+            {
+              "id": "be-cache-1",
+              "title": "Redis, Server Side, CDN",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Redis",
+                "Server Side",
+                "CDN"
+              ]
+            },
+            {
+              "id": "be-cache-2",
+              "title": "Memcached",
+              "classification": "Alternativa"
+            },
+            {
+              "id": "be-cache-3",
+              "title": "Client Side",
+              "classification": "Ordem Livre"
+            }
+          ]
+        },
+        {
+          "id": "be-b10-sec",
+          "title": "Web Security",
+          "tableRef": "Tabela 10",
+          "stageId": "be-s7",
+          "topics": [
+            {
+              "id": "be-sec-1",
+              "title": "Hashing Algorithms: scrypt, bcrypt",
+              "classification": "Recomendado",
+              "subtopics": [
+                "scrypt",
+                "bcrypt"
+              ]
+            },
+            {
+              "id": "be-sec-2",
+              "title": "Hashing Algorithms: MD5, SHA",
+              "classification": "Ordem Livre",
+              "subtopics": [
+                "MD5",
+                "SHA"
+              ]
+            },
+            {
+              "id": "be-sec-3",
+              "title": "API Security Best Practices",
+              "classification": "Recomendado",
+              "subtopics": [
+                "HTTPS",
+                "OWASP Risks",
+                "CORS",
+                "SSL/TLS",
+                "CSP",
+                "Server Security"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "be-b10-test",
+          "title": "Testing",
+          "tableRef": "Tabela 10",
+          "stageId": "be-s8",
+          "topics": [
+            {
+              "id": "be-test-1",
+              "title": "Testes de Back-end",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Integration Testing",
+                "Unit Testing",
+                "Functional Testing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "be-b10-cicd",
+          "title": "CI / CD",
+          "tableRef": "Tabela 10",
+          "stageId": "be-s9",
+          "topics": [
+            {
+              "id": "be-cicd-1",
+              "title": "Integração Contínua e Entrega Contínua",
+              "classification": "Tópico Geral"
+            }
+          ]
+        },
+        {
+          "id": "be-b11-moredb",
+          "title": "More about Databases",
+          "tableRef": "Tabela 11",
+          "stageId": "be-s10",
+          "topics": [
+            {
+              "id": "be-mdb-1",
+              "title": "Conceitos Avançados de Bancos",
+              "classification": "Recomendado",
+              "subtopics": [
+                "ORMs",
+                "ACID",
+                "Transactions",
+                "N+1 Problem",
+                "Normalization",
+                "Failure Modes",
+                "Profiling Performance",
+                "Migrations"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "be-b11-scale",
+          "title": "Scaling Databases",
+          "tableRef": "Tabela 11",
+          "stageId": "be-s11",
+          "topics": [
+            {
+              "id": "be-sdb-1",
+              "title": "Database Indexes",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "be-sdb-2",
+              "title": "Replicação, Sharding e CAP",
+              "classification": "Ordem Livre",
+              "subtopics": [
+                "Data Replication",
+                "Sharding Strategies",
+                "CAP Theorem"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "be-b12-design",
+          "title": "Design & Dev. Principles",
+          "tableRef": "Tabela 12",
+          "stageId": "be-s12",
+          "topics": [
+            {
+              "id": "be-des-1",
+              "title": "Princípios de Design e Desenvolvimento",
+              "classification": "Ordem Livre",
+              "subtopics": [
+                "GOF Design Patterns",
+                "Domain Driven Design (DDD)",
+                "Test Driven Development (TDD)",
+                "CQRS",
+                "Event Sourcing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "be-b12-arch",
+          "title": "Architectural Patterns",
+          "tableRef": "Tabela 12",
+          "stageId": "be-s12",
+          "topics": [
+            {
+              "id": "be-arch-1",
+              "title": "Monolithic Apps, Microservices, Serverless",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Monolithic Apps",
+                "Microservices",
+                "Serverless"
+              ]
+            },
+            {
+              "id": "be-arch-2",
+              "title": "SOA, Service Mesh, Twelve Factor Apps",
+              "classification": "Ordem Livre",
+              "subtopics": [
+                "SOA",
+                "Service Mesh",
+                "Twelve Factor Apps"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "be-b12-cont",
+          "title": "Containerization vs Virt.",
+          "tableRef": "Tabela 12",
+          "stageId": "be-s13",
+          "topics": [
+            {
+              "id": "be-cont-1",
+              "title": "Containers e Virtualização",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Docker",
+                "Kubernetes",
+                "LXC"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "be-b13-ws",
+          "title": "Web Servers",
+          "tableRef": "Tabela 13",
+          "stageId": "be-s14",
+          "topics": [
+            {
+              "id": "be-ws-1",
+              "title": "Nginx",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "be-ws-2",
+              "title": "Apache, Caddy",
+              "classification": "Alternativa",
+              "subtopics": [
+                "Apache",
+                "Caddy"
+              ]
+            },
+            {
+              "id": "be-ws-3",
+              "title": "MS IIS",
+              "classification": "Ordem Livre"
+            }
+          ]
+        },
+        {
+          "id": "be-b13-search",
+          "title": "Search Engines",
+          "tableRef": "Tabela 13",
+          "stageId": "be-s14",
+          "topics": [
+            {
+              "id": "be-srch-1",
+              "title": "Elasticsearch",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "be-srch-2",
+              "title": "Solr",
+              "classification": "Alternativa"
+            }
+          ]
+        },
+        {
+          "id": "be-b13-mq",
+          "title": "Message Brokers",
+          "tableRef": "Tabela 13",
+          "stageId": "be-s14",
+          "topics": [
+            {
+              "id": "be-mq-1",
+              "title": "Kafka",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "be-mq-2",
+              "title": "RabbitMQ",
+              "classification": "Alternativa"
+            }
+          ]
+        },
+        {
+          "id": "be-b13-rt",
+          "title": "Real-Time Data & GraphQL",
+          "tableRef": "Tabela 13",
+          "stageId": "be-s15",
+          "topics": [
+            {
+              "id": "be-rt-1",
+              "title": "Server Sent Events & WebSockets",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Server Sent Events",
+                "WebSockets"
+              ]
+            },
+            {
+              "id": "be-rt-2",
+              "title": "Long Polling & Short Polling",
+              "classification": "Ordem Livre",
+              "subtopics": [
+                "Long Polling",
+                "Short Polling"
+              ]
+            },
+            {
+              "id": "be-rt-3",
+              "title": "GraphQL",
+              "classification": "Tópico Geral"
+            }
+          ]
+        },
+        {
+          "id": "be-b13-nosql",
+          "title": "NoSQL Databases",
+          "tableRef": "Tabela 13",
+          "stageId": "be-s16",
+          "topics": [
+            {
+              "id": "be-nosql-1",
+              "title": "Key-Value: Redis",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "be-nosql-2",
+              "title": "Key-Value: DynamoDB",
+              "classification": "Alternativa"
+            },
+            {
+              "id": "be-nosql-3",
+              "title": "Document DBs: MongoDB, CouchDB",
+              "classification": "Alternativa",
+              "subtopics": [
+                "MongoDB",
+                "CouchDB"
+              ]
+            },
+            {
+              "id": "be-nosql-4",
+              "title": "Realtime: Firebase, RethinkDB",
+              "classification": "Alternativa",
+              "subtopics": [
+                "Firebase",
+                "RethinkDB"
+              ]
+            },
+            {
+              "id": "be-nosql-5",
+              "title": "Time Series: InfluxDB, TimescaleDB",
+              "classification": "Alternativa",
+              "subtopics": [
+                "InfluxDB",
+                "TimescaleDB"
+              ]
+            },
+            {
+              "id": "be-nosql-6",
+              "title": "Column DBs: Cassandra, HBase",
+              "classification": "Alternativa",
+              "subtopics": [
+                "Cassandra",
+                "HBase"
+              ]
+            },
+            {
+              "id": "be-nosql-7",
+              "title": "Graph DBs: Neo4j, AWS Neptune",
+              "classification": "Alternativa",
+              "subtopics": [
+                "Neo4j",
+                "AWS Neptune"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "be-b14-infra",
+          "title": "Infraestrutura, Escala e Observabilidade",
+          "tableRef": "Tabela 14",
+          "stageId": "be-s17",
+          "topics": [
+            {
+              "id": "be-inf-1",
+              "title": "Basic Infrastructure Knowledge",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Fundamentos de infraestrutura (ver trilha DevOps)"
+              ]
+            },
+            {
+              "id": "be-inf-2",
+              "title": "Building For Scale — Mitigation Strategies",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Graceful Degradation",
+                "Throttling",
+                "Backpressure",
+                "Loadshifting",
+                "Circuit Breaker"
+              ]
+            },
+            {
+              "id": "be-inf-3",
+              "title": "Building For Scale — Estratégias Gerais",
+              "classification": "Ordem Livre",
+              "subtopics": [
+                "Migration Strategies",
+                "Types of Scaling"
+              ]
+            },
+            {
+              "id": "be-inf-4",
+              "title": "Difference & Usage",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Instrumentation",
+                "Monitoring",
+                "Telemetry"
+              ]
+            },
+            {
+              "id": "be-inf-5",
+              "title": "Observability",
+              "classification": "Ordem Livre",
+              "subtopics": [
+                "Métricas, logs e rastreamento de falhas"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "be-b14-next",
+          "title": "Trilhas Relevantes",
+          "tableRef": "Tabela 14",
+          "stageId": "be-s18",
+          "topics": [
+            {
+              "id": "be-next-1",
+              "title": "DevOps, Full Stack",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "DevOps",
+                "Full Stack"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-analyst",
+      "slug": "data-analyst",
+      "name": "Analista de Dados (Data Analyst)",
+      "shortTag": "DADOS",
+      "description": "Trilha completa para Data Analyst: fundamentos em Excel e SQL, programação (Python/R), coleta e limpeza de dados, análise descritiva e estatística, visualização, Machine Learning e Big Data.",
+      "color": "#A855F7",
+      "recommendations": [
+        {
+          "label": "Portfólio",
+          "value": "Projetos práticos (ex.: previsão de tendências de vendas e segmentação de clientes)."
+        },
+        {
+          "label": "Competições",
+          "value": "Participe do Kaggle para aprender com a comunidade."
+        },
+        {
+          "label": "Cursos e Certificações",
+          "value": "Explore Coursera, edX, Udemy e DataCamp."
+        },
+        {
+          "label": "Networking",
+          "value": "Participe de eventos, comunidades, mentorias, webinars e discussões da área."
+        }
+      ],
+      "stages": [
+        {
+          "id": "da-s1",
+          "order": 1,
+          "title": "Introduction & Key Concepts"
+        },
+        {
+          "id": "da-s2",
+          "order": 2,
+          "title": "Analysis / Reporting with Excel"
+        },
+        {
+          "id": "da-s3",
+          "order": 3,
+          "title": "Learn SQL",
+          "highlight": true
+        },
+        {
+          "id": "da-s4",
+          "order": 4,
+          "title": "Programming (Python / R)"
+        },
+        {
+          "id": "da-s5",
+          "order": 5,
+          "title": "Data Collection & Cleanup"
+        },
+        {
+          "id": "da-s6",
+          "order": 6,
+          "title": "Descriptive Analysis"
+        },
+        {
+          "id": "da-s7",
+          "order": 7,
+          "title": "Statistical Analysis"
+        },
+        {
+          "id": "da-s8",
+          "order": 8,
+          "title": "Data Visualisation"
+        },
+        {
+          "id": "da-s9",
+          "order": 9,
+          "title": "Machine Learning"
+        },
+        {
+          "id": "da-s10",
+          "order": 10,
+          "title": "Deep Learning (Optional)"
+        },
+        {
+          "id": "da-s11",
+          "order": 11,
+          "title": "Big Data Technologies"
+        },
+        {
+          "id": "da-s12",
+          "order": 12,
+          "title": "Portfolio, Kaggle & Courses"
+        },
+        {
+          "id": "da-s13",
+          "order": 13,
+          "title": "AI and Data Scientist Roadmap",
+          "highlight": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "da-b15-intro",
+          "title": "Related Roadmaps & Introduction",
+          "tableRef": "Tabela 15",
+          "stageId": "da-s1",
+          "topics": [
+            {
+              "id": "da-rel-1",
+              "title": "Related Roadmaps",
+              "classification": "Ordem Livre",
+              "subtopics": [
+                "AI and Data Scientist Roadmap",
+                "SQL Roadmap",
+                "Python Roadmap",
+                "Prompt Engineering Roadmap"
+              ]
+            },
+            {
+              "id": "da-intro-1",
+              "title": "What is Data Analytics",
+              "classification": "Tópico Geral"
+            },
+            {
+              "id": "da-intro-2",
+              "title": "Types of Data Analytics",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Descriptive",
+                "Diagnostic",
+                "Predictive",
+                "Prescriptive"
+              ]
+            },
+            {
+              "id": "da-intro-3",
+              "title": "Key Concepts",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Collection",
+                "Cleanup",
+                "Exploration",
+                "Visualisation",
+                "Statistical Analysis",
+                "Machine Learning"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "da-b15-excel",
+          "title": "Analysis / Reporting with Excel",
+          "tableRef": "Tabela 15",
+          "stageId": "da-s2",
+          "topics": [
+            {
+              "id": "da-ex-1",
+              "title": "Common Functions",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "IF",
+                "DATEDIF",
+                "VLOOKUP / HLOOKUP",
+                "REPLACE / SUBSTITUTE",
+                "UPPER / LOWER / PROPER",
+                "CONCAT",
+                "TRIM",
+                "AVERAGE",
+                "COUNT",
+                "SUM",
+                "MIN / MAX"
+              ]
+            },
+            {
+              "id": "da-ex-2",
+              "title": "Charting & Pivot Tables",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Charting",
+                "Pivot Tables"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "da-b15-sql",
+          "title": "Learn SQL",
+          "tableRef": "Tabela 15",
+          "stageId": "da-s3",
+          "topics": [
+            {
+              "id": "da-sql-1",
+              "title": "Learn SQL",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Consultas, modelagem e manipulação em bancos relacionais"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "da-b15-prog",
+          "title": "Gain Programming Skills",
+          "tableRef": "Tabela 15",
+          "stageId": "da-s4",
+          "topics": [
+            {
+              "id": "da-prog-1",
+              "title": "Programming Lang.: Python, R",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Python",
+                "R"
+              ]
+            },
+            {
+              "id": "da-prog-2",
+              "title": "Data Manipulation Libraries: Pandas, Dplyr",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Pandas",
+                "Dplyr"
+              ]
+            },
+            {
+              "id": "da-prog-3",
+              "title": "Data Visualisation Libraries: Matplotlib, ggplot2",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Matplotlib",
+                "ggplot2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "da-b16-collect",
+          "title": "Data Collection & Cleanup",
+          "tableRef": "Tabela 16",
+          "stageId": "da-s5",
+          "topics": [
+            {
+              "id": "da-col-1",
+              "title": "Data Collection",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Databases",
+                "CSV Files",
+                "APIs",
+                "Web Scraping"
+              ]
+            },
+            {
+              "id": "da-col-2",
+              "title": "Data Cleanup",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Handling Missing Data",
+                "Removing Duplicates",
+                "Finding Outliers",
+                "Data Transformation",
+                "Libraries: Pandas, Dplyr"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "da-b16-desc",
+          "title": "Descriptive Analysis",
+          "tableRef": "Tabela 16",
+          "stageId": "da-s6",
+          "topics": [
+            {
+              "id": "da-desc-1",
+              "title": "Dispersion",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Range",
+                "Variance",
+                "Standard Deviation"
+              ]
+            },
+            {
+              "id": "da-desc-2",
+              "title": "Central Tendency",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Mean",
+                "Median",
+                "Mode",
+                "Average"
+              ]
+            },
+            {
+              "id": "da-desc-3",
+              "title": "Distribution Space & Visualizing",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Skewness",
+                "Kurtosis",
+                "Visualizing Distributions"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "da-b16-stat",
+          "title": "Statistical Analysis",
+          "tableRef": "Tabela 16",
+          "stageId": "da-s7",
+          "topics": [
+            {
+              "id": "da-stat-1",
+              "title": "Statistical Analysis",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Hypothesis Testing",
+                "Correlation Analysis",
+                "Regression"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "da-b16-vis",
+          "title": "Data Visualisation",
+          "tableRef": "Tabela 16",
+          "stageId": "da-s8",
+          "topics": [
+            {
+              "id": "da-vis-1",
+              "title": "Tools: Tableau, Power BI",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Tableau",
+                "Power BI"
+              ]
+            },
+            {
+              "id": "da-vis-2",
+              "title": "Libraries: Matplotlib, ggplot2, Seaborn",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Matplotlib",
+                "ggplot2",
+                "Seaborn"
+              ]
+            },
+            {
+              "id": "da-vis-3",
+              "title": "Charting",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Bar Charts",
+                "Histograms",
+                "Line Chart",
+                "Stacked Charts",
+                "Scatter Plot",
+                "Heatmap",
+                "Funnel Charts",
+                "Pie Charts"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "da-b17-ml",
+          "title": "Machine Learning",
+          "tableRef": "Tabela 17",
+          "stageId": "da-s9",
+          "topics": [
+            {
+              "id": "da-ml-1",
+              "title": "Types of Machine Learning",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Supervised",
+                "Unsupervised",
+                "Reinforcement Learning"
+              ]
+            },
+            {
+              "id": "da-ml-2",
+              "title": "Popular Algorithms",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Decision Trees",
+                "Naive Bayes",
+                "KNN",
+                "K-Means Clustering",
+                "Logistic Regression"
+              ]
+            },
+            {
+              "id": "da-ml-3",
+              "title": "Model Evaluation Techniques",
+              "classification": "Tópico Geral"
+            }
+          ]
+        },
+        {
+          "id": "da-b17-dl",
+          "title": "Deep Learning (Optional)",
+          "tableRef": "Tabela 17",
+          "stageId": "da-s10",
+          "topics": [
+            {
+              "id": "da-dl-1",
+              "title": "Deep Learning Concepts",
+              "classification": "Ordem Livre",
+              "subtopics": [
+                "Learn the Basics",
+                "Practice Training Models",
+                "Image Recognition",
+                "Natural Language Processing"
+              ]
+            },
+            {
+              "id": "da-dl-2",
+              "title": "Neural Networks: CNNs, RNN",
+              "classification": "Ordem Livre",
+              "subtopics": [
+                "CNNs",
+                "RNN"
+              ]
+            },
+            {
+              "id": "da-dl-3",
+              "title": "Frameworks: TensorFlow, PyTorch",
+              "classification": "Ordem Livre",
+              "subtopics": [
+                "TensorFlow",
+                "PyTorch"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "da-b17-bd",
+          "title": "Big Data Technologies",
+          "tableRef": "Tabela 17",
+          "stageId": "da-s11",
+          "topics": [
+            {
+              "id": "da-bd-1",
+              "title": "Big Data Concepts & Storage",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Big Data Concepts",
+                "Data Storage Solutions"
+              ]
+            },
+            {
+              "id": "da-bd-2",
+              "title": "Frameworks: Hadoop, Spark",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Hadoop",
+                "Spark"
+              ]
+            },
+            {
+              "id": "da-bd-3",
+              "title": "Parallel Processing: MPI, MapReduce",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "MPI",
+                "MapReduce"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "da-b17-port",
+          "title": "Portfolio, Kaggle & Courses",
+          "tableRef": "Tabela 17",
+          "stageId": "da-s12",
+          "topics": [
+            {
+              "id": "da-port-1",
+              "title": "Portfólio, Kaggle & Certificações",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Projetos práticos (previsão de vendas, segmentação)",
+                "Competições Kaggle",
+                "Coursera, edX, Udemy, DataCamp",
+                "Networking e comunidades"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "da-b18-next",
+          "title": "Keep Learning",
+          "tableRef": "Tabela 18",
+          "stageId": "da-s13",
+          "topics": [
+            {
+              "id": "da-next-1",
+              "title": "AI and Data Scientist Roadmap",
+              "classification": "Recomendado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-data-scientist",
+      "slug": "ai-data-scientist",
+      "name": "Cientista de Dados e IA (AI & DS)",
+      "shortTag": "IA & DS",
+      "description": "Trilha em 8 etapas sequenciais integrando matemática, estatística, econometria, programação, EDA, Machine Learning, Deep Learning e MLOps com materiais curados.",
+      "color": "#6D28D9",
+      "stages": [
+        {
+          "id": "ai-s1",
+          "order": 1,
+          "title": "Mathematics"
+        },
+        {
+          "id": "ai-s2",
+          "order": 2,
+          "title": "Statistics"
+        },
+        {
+          "id": "ai-s3",
+          "order": 3,
+          "title": "Econometrics"
+        },
+        {
+          "id": "ai-s4",
+          "order": 4,
+          "title": "Coding (Python & SQL)"
+        },
+        {
+          "id": "ai-s5",
+          "order": 5,
+          "title": "Exploratory Data Analysis"
+        },
+        {
+          "id": "ai-s6",
+          "order": 6,
+          "title": "Machine Learning"
+        },
+        {
+          "id": "ai-s7",
+          "order": 7,
+          "title": "Deep Learning"
+        },
+        {
+          "id": "ai-s8",
+          "order": 8,
+          "title": "MLOps"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "ai-b19-rel",
+          "title": "Related Roadmaps",
+          "tableRef": "Tabela 19",
+          "stageId": "ai-s1",
+          "topics": [
+            {
+              "id": "ai-rel-1",
+              "title": "Data Analyst Roadmap & Prompt Engineering Roadmap",
+              "classification": "Ordem Livre",
+              "subtopics": [
+                "Data Analyst Roadmap",
+                "Prompt Engineering Roadmap"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ai-b19-math",
+          "title": "1. Mathematics (Linear Algebra, Calculus, Math. Analysis)",
+          "tableRef": "Tabela 19",
+          "stageId": "ai-s1",
+          "topics": [
+            {
+              "id": "ai-math-1",
+              "title": "Mathematics for Machine Learning",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Linear Algebra",
+                "Calculus",
+                "Mathematical Analysis"
+              ],
+              "resourceType": "Course"
+            },
+            {
+              "id": "ai-math-2",
+              "title": "Coursera: Algebra and Differential Calculus",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Differential Calculus"
+              ],
+              "resourceType": "Course"
+            }
+          ]
+        },
+        {
+          "id": "ai-b19-stat",
+          "title": "2. Statistics",
+          "tableRef": "Tabela 19",
+          "stageId": "ai-s2",
+          "topics": [
+            {
+              "id": "ai-stat-1",
+              "title": "Statistics & CLT — Coursera: Introduction to Statistics",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Statistics",
+                "Central Limit Theorem"
+              ],
+              "resourceType": "Course"
+            },
+            {
+              "id": "ai-stat-2",
+              "title": "Hypothesis Testing — Coursera: Hypothesis Testing",
+              "classification": "Recomendado",
+              "resourceType": "Course"
+            },
+            {
+              "id": "ai-stat-3",
+              "title": "Probability and Sampling — Coursera: Probability and Statistics",
+              "classification": "Recomendado",
+              "resourceType": "Course"
+            },
+            {
+              "id": "ai-stat-4",
+              "title": "AB Testing: Practitioner's Guide to Statistical Tests",
+              "classification": "Tópico Geral",
+              "resourceType": "Article"
+            },
+            {
+              "id": "ai-stat-5",
+              "title": "AB Testing: Experiment Design Article",
+              "classification": "Tópico Geral",
+              "resourceType": "Article"
+            },
+            {
+              "id": "ai-stat-6",
+              "title": "Increasing Test Sensitivity: Minimum Detectable Effect",
+              "classification": "Tópico Geral",
+              "resourceType": "Article"
+            },
+            {
+              "id": "ai-stat-7",
+              "title": "Paper: Improving Test Sensitivity",
+              "classification": "Tópico Geral",
+              "resourceType": "Paper"
+            },
+            {
+              "id": "ai-stat-8",
+              "title": "Paper: Improving Sensitivity (CUPED)",
+              "classification": "Tópico Geral",
+              "resourceType": "Paper"
+            },
+            {
+              "id": "ai-stat-9",
+              "title": "CUPED at Booking.com",
+              "classification": "Tópico Geral",
+              "resourceType": "Article"
+            },
+            {
+              "id": "ai-stat-10",
+              "title": "Doordash: CUPAC",
+              "classification": "Tópico Geral",
+              "resourceType": "Article"
+            },
+            {
+              "id": "ai-stat-11",
+              "title": "Netflix: Stratification",
+              "classification": "Tópico Geral",
+              "resourceType": "Paper"
+            },
+            {
+              "id": "ai-stat-12",
+              "title": "Ratio Metrics: Microsoft: Delta Method in Metric Analytics",
+              "classification": "Tópico Geral",
+              "resourceType": "Paper"
+            },
+            {
+              "id": "ai-stat-13",
+              "title": "Ratio Metrics: Paper: Ratio Metrics",
+              "classification": "Tópico Geral",
+              "resourceType": "Paper"
+            }
+          ]
+        },
+        {
+          "id": "ai-b20-econ",
+          "title": "3. Econometrics",
+          "tableRef": "Tabela 20",
+          "stageId": "ai-s3",
+          "topics": [
+            {
+              "id": "ai-econ-1",
+              "title": "Pre-requisites: Fundamentals of Econometrics",
+              "classification": "Recomendado",
+              "resourceType": "Book"
+            },
+            {
+              "id": "ai-econ-2",
+              "title": "Intro to Econometrics (Regression, Time Series, Fitting Distributions)",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Regression",
+                "Time Series",
+                "Fitting Distributions"
+              ],
+              "resourceType": "Book"
+            },
+            {
+              "id": "ai-econ-3",
+              "title": "Coursera: Econometrics",
+              "classification": "Tópico Geral",
+              "resourceType": "Course"
+            },
+            {
+              "id": "ai-econ-4",
+              "title": "Kaggle: Learn Time Series",
+              "classification": "Tópico Geral",
+              "resourceType": "Course"
+            },
+            {
+              "id": "ai-econ-5",
+              "title": "Kaggle: Time Series Basics",
+              "classification": "Tópico Geral",
+              "resourceType": "Tutorial"
+            },
+            {
+              "id": "ai-econ-6",
+              "title": "ARIMA model for Time Series",
+              "classification": "Tópico Geral",
+              "resourceType": "Tutorial"
+            },
+            {
+              "id": "ai-econ-7",
+              "title": "Time Series Models",
+              "classification": "Tópico Geral",
+              "resourceType": "Tutorial"
+            },
+            {
+              "id": "ai-econ-8",
+              "title": "Forecasting Task with Solution",
+              "classification": "Tópico Geral",
+              "resourceType": "OpenSource"
+            },
+            {
+              "id": "ai-econ-9",
+              "title": "Coursera: Linear Regression",
+              "classification": "Tópico Geral",
+              "resourceType": "Course"
+            }
+          ]
+        },
+        {
+          "id": "ai-b20-code",
+          "title": "4. Coding (Python & SQL)",
+          "tableRef": "Tabela 20",
+          "stageId": "ai-s4",
+          "topics": [
+            {
+              "id": "ai-code-1",
+              "title": "Python: Learn Python: Kaggle",
+              "classification": "Recomendado",
+              "resourceType": "Course"
+            },
+            {
+              "id": "ai-code-2",
+              "title": "Python: Google's Python Class",
+              "classification": "Alternativa",
+              "resourceType": "Course"
+            },
+            {
+              "id": "ai-code-3",
+              "title": "DSA (Python): Algorithmic Exercises",
+              "classification": "Tópico Geral",
+              "resourceType": "Tutorial + Challenges"
+            },
+            {
+              "id": "ai-code-4",
+              "title": "DSA (Python): Study Plans Leetcode",
+              "classification": "Tópico Geral",
+              "resourceType": "Challenges"
+            },
+            {
+              "id": "ai-code-5",
+              "title": "DSA (Python): Algorithms Specialization",
+              "classification": "Tópico Geral",
+              "resourceType": "Course"
+            },
+            {
+              "id": "ai-code-6",
+              "title": "Learn SQL: SQL Tutorial",
+              "classification": "Recomendado",
+              "resourceType": "Course"
+            }
+          ]
+        },
+        {
+          "id": "ai-b21-eda",
+          "title": "5. Exploratory Data Analysis (EDA)",
+          "tableRef": "Tabela 21",
+          "stageId": "ai-s5",
+          "note": "Foco: Data understanding, Data Analysis and Visualization",
+          "topics": [
+            {
+              "id": "ai-eda-1",
+              "title": "Exploratory Data Analysis with Python and Pandas",
+              "classification": "Recomendado",
+              "resourceType": "Course"
+            },
+            {
+              "id": "ai-eda-2",
+              "title": "Exploratory Data Analysis for Machine Learning",
+              "classification": "Tópico Geral",
+              "resourceType": "Course"
+            },
+            {
+              "id": "ai-eda-3",
+              "title": "Exploratory Data Analysis with Seaborn",
+              "classification": "Tópico Geral",
+              "resourceType": "Course"
+            }
+          ]
+        },
+        {
+          "id": "ai-b21-ml",
+          "title": "6. Machine Learning",
+          "tableRef": "Tabela 21",
+          "stageId": "ai-s6",
+          "note": "Classic ML (Supervised, Unsupervised), Advanced ML (Ensembles, NNs)",
+          "topics": [
+            {
+              "id": "ai-ml-1",
+              "title": "Open Machine Learning Course Open Data Science",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Supervised",
+                "Unsupervised",
+                "Ensembles"
+              ],
+              "resourceType": "Course"
+            },
+            {
+              "id": "ai-ml-2",
+              "title": "Machine Learning Specialization",
+              "classification": "Recomendado",
+              "resourceType": "Course"
+            },
+            {
+              "id": "ai-ml-3",
+              "title": "Pattern Recognition & ML by Christopher M. Bishop",
+              "classification": "Tópico Geral",
+              "resourceType": "eBook"
+            },
+            {
+              "id": "ai-ml-4",
+              "title": "GitHub repository with notes & code from the eBook above",
+              "classification": "Tópico Geral",
+              "resourceType": "Repository"
+            }
+          ]
+        },
+        {
+          "id": "ai-b21-dl",
+          "title": "7. Deep Learning",
+          "tableRef": "Tabela 21",
+          "stageId": "ai-s7",
+          "note": "Fully Connected, CNN, RNN, LSTM, Transformers, Transfer Learning",
+          "topics": [
+            {
+              "id": "ai-dl-1",
+              "title": "Deep Learning Specialization",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Fully Connected",
+                "CNN",
+                "RNN",
+                "LSTM",
+                "Transfer Learning"
+              ],
+              "resourceType": "Courses"
+            },
+            {
+              "id": "ai-dl-2",
+              "title": "Deep Learning Book",
+              "classification": "Tópico Geral",
+              "resourceType": "eBook"
+            },
+            {
+              "id": "ai-dl-3",
+              "title": "Attention is all you need",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Transformers"
+              ],
+              "resourceType": "Paper"
+            },
+            {
+              "id": "ai-dl-4",
+              "title": "The Illustrated Transformer",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Transformers"
+              ],
+              "resourceType": "Article"
+            }
+          ]
+        },
+        {
+          "id": "ai-b21-mlops",
+          "title": "8. MLOps",
+          "tableRef": "Tabela 21",
+          "stageId": "ai-s8",
+          "note": "Deployment Models, CI/CD",
+          "topics": [
+            {
+              "id": "ai-mlops-1",
+              "title": "MLOps Specialization",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Deployment Models",
+                "CI/CD"
+              ],
+              "resourceType": "Courses"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "git-github",
+      "slug": "git-github",
+      "name": "Git e GitHub (Learn Git and GitHub)",
+      "shortTag": "GIT",
+      "description": "Trilha completa de Git e GitHub: controle de versão, repositórios, branches, colaboração remota, merge strategies, tópicos intermediários e avançados, GitHub CLI, Actions e Developer Tools.",
+      "color": "#C084FC",
+      "stages": [
+        {
+          "id": "git-s1",
+          "order": 1,
+          "title": "Learn the Basics & Repository"
+        },
+        {
+          "id": "git-s2",
+          "order": 2,
+          "title": "Branching Basics"
+        },
+        {
+          "id": "git-s3",
+          "order": 3,
+          "title": "Basic Collaboration & GitHub"
+        },
+        {
+          "id": "git-s4",
+          "order": 4,
+          "title": "Best Practices & Docs"
+        },
+        {
+          "id": "git-s5",
+          "order": 5,
+          "title": "Intermediate Git Topics"
+        },
+        {
+          "id": "git-s6",
+          "order": 6,
+          "title": "Hooks, Patch & Submodules"
+        },
+        {
+          "id": "git-s7",
+          "order": 7,
+          "title": "GitHub CLI & Actions"
+        },
+        {
+          "id": "git-s8",
+          "order": 8,
+          "title": "Advanced Git Topics"
+        },
+        {
+          "id": "git-s9",
+          "order": 9,
+          "title": "GitHub Developer Tools"
+        },
+        {
+          "id": "git-s10",
+          "order": 10,
+          "title": "More GitHub Features"
+        },
+        {
+          "id": "git-s11",
+          "order": 11,
+          "title": "Frontend / Backend / DevOps",
+          "highlight": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "git-b22-basics",
+          "title": "Learn the Basics",
+          "tableRef": "Tabela 22",
+          "stageId": "git-s1",
+          "topics": [
+            {
+              "id": "git-bas-1",
+              "title": "What is Version Control?",
+              "classification": "Tópico Geral"
+            },
+            {
+              "id": "git-bas-2",
+              "title": "Why use Version Control?",
+              "classification": "Tópico Geral"
+            },
+            {
+              "id": "git-bas-3",
+              "title": "Git vs Other VCS",
+              "classification": "Tópico Geral"
+            },
+            {
+              "id": "git-bas-4",
+              "title": "Installing Git Locally",
+              "classification": "Tópico Geral"
+            }
+          ]
+        },
+        {
+          "id": "git-b22-repo",
+          "title": "What is a Repository",
+          "tableRef": "Tabela 22",
+          "stageId": "git-s1",
+          "topics": [
+            {
+              "id": "git-repo-1",
+              "title": "git init",
+              "classification": "Tópico Geral"
+            },
+            {
+              "id": "git-repo-2",
+              "title": "git config (Local vs Global Config)",
+              "classification": "Tópico Geral"
+            },
+            {
+              "id": "git-repo-3",
+              "title": "Working Directory",
+              "classification": "Tópico Geral"
+            },
+            {
+              "id": "git-repo-4",
+              "title": "Staging Area",
+              "classification": "Tópico Geral"
+            },
+            {
+              "id": "git-repo-5",
+              "title": "Committing Changes",
+              "classification": "Tópico Geral"
+            },
+            {
+              "id": "git-repo-6",
+              "title": ".gitignore",
+              "classification": "Tópico Geral"
+            },
+            {
+              "id": "git-repo-7",
+              "title": "Viewing Commit History",
+              "classification": "Tópico Geral"
+            }
+          ]
+        },
+        {
+          "id": "git-b22-branch",
+          "title": "Branching Basics",
+          "tableRef": "Tabela 22",
+          "stageId": "git-s2",
+          "topics": [
+            {
+              "id": "git-br-1",
+              "title": "Creating Branch",
+              "classification": "Tópico Geral"
+            },
+            {
+              "id": "git-br-2",
+              "title": "Renaming Branch",
+              "classification": "Tópico Geral"
+            },
+            {
+              "id": "git-br-3",
+              "title": "Deleting Branch",
+              "classification": "Tópico Geral"
+            },
+            {
+              "id": "git-br-4",
+              "title": "Checkout Branch",
+              "classification": "Tópico Geral"
+            },
+            {
+              "id": "git-br-5",
+              "title": "Merging Basics",
+              "classification": "Tópico Geral"
+            }
+          ]
+        },
+        {
+          "id": "git-b23-remotes",
+          "title": "Git Remotes & GitHub Essentials",
+          "tableRef": "Tabela 23",
+          "stageId": "git-s3",
+          "topics": [
+            {
+              "id": "git-rem-1",
+              "title": "Git Remotes",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Cloning Repositories",
+                "Managing Remotes",
+                "Pushing / Pulling Changes",
+                "Fetch without Merge"
+              ]
+            },
+            {
+              "id": "git-rem-2",
+              "title": "GitHub Essentials",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Creating Account",
+                "GitHub Interface",
+                "Setting up Profile (Profile Readme)",
+                "Creating Repositories (Private vs Public)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "git-b23-merge",
+          "title": "Merge Strategies & Collaboration on GitHub",
+          "tableRef": "Tabela 23",
+          "stageId": "git-s3",
+          "topics": [
+            {
+              "id": "git-mrg-1",
+              "title": "Merge Strategies",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Fast-Forward vs Non-FF",
+                "Rebase",
+                "Squash",
+                "Handling Conflicts",
+                "Cherry Picking Commits"
+              ]
+            },
+            {
+              "id": "git-col-1",
+              "title": "Collaboration on GitHub",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Forking vs Cloning",
+                "Issues",
+                "Pull Requests (Creating PR, PR from a Fork, Collaborators)",
+                "Labelling Issues / PRs",
+                "Commenting: Saved Replies, Mentions, Reactions",
+                "GitHub Discussions"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "git-b23-bp",
+          "title": "Best Practices & Documentation",
+          "tableRef": "Tabela 23",
+          "stageId": "git-s4",
+          "topics": [
+            {
+              "id": "git-bp-1",
+              "title": "Best Practices",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Commit Messages",
+                "Branch Naming",
+                "PR Guidelines",
+                "Code Reviews",
+                "Contribution Guidelines",
+                "Clean Git History"
+              ]
+            },
+            {
+              "id": "git-doc-1",
+              "title": "Documentation",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Markdown",
+                "Project Readme",
+                "GitHub Wikis",
+                "CITATION files"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "git-b24-inter",
+          "title": "Intermediate Git Topics & Team Management",
+          "tableRef": "Tabela 24",
+          "stageId": "git-s5",
+          "topics": [
+            {
+              "id": "git-int-1",
+              "title": "Git Stash Basics",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Armazenamento temporário de alterações não comitadas"
+              ]
+            },
+            {
+              "id": "git-int-2",
+              "title": "Working in a Team",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Collaborators / Members",
+                "GitHub Organizations",
+                "Teams within Organization"
+              ]
+            },
+            {
+              "id": "git-int-3",
+              "title": "GitHub Projects",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Project Planning",
+                "Kanban Boards",
+                "Roadmaps",
+                "Automations"
+              ]
+            },
+            {
+              "id": "git-int-4",
+              "title": "History",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Linear vs Non-Linear",
+                "HEAD",
+                "Detached HEAD",
+                "git log options"
+              ]
+            },
+            {
+              "id": "git-int-5",
+              "title": "Undoing Changes",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "git revert",
+                "git reset (--soft, --hard, --mixed)"
+              ]
+            },
+            {
+              "id": "git-int-6",
+              "title": "Viewing Diffs",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Between Commits",
+                "Between Branches",
+                "Staged Changes",
+                "Unstaged Changes"
+              ]
+            },
+            {
+              "id": "git-int-7",
+              "title": "Rewriting History",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "git commit --amend",
+                "git rebase",
+                "git filter-branch",
+                "git push --force"
+              ]
+            },
+            {
+              "id": "git-int-8",
+              "title": "Tagging",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Managing Tags",
+                "Pushing Tags",
+                "Checkout Tags",
+                "GitHub Releases"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "git-b24-hooks",
+          "title": "Hooks, Patch & Submodules",
+          "tableRef": "Tabela 24",
+          "stageId": "git-s6",
+          "topics": [
+            {
+              "id": "git-hk-1",
+              "title": "Git Hooks",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "What and Why?",
+                "Client vs Server Hooks",
+                "commit-msg",
+                "post-checkout",
+                "post-update",
+                "pre-commit",
+                "pre-push"
+              ]
+            },
+            {
+              "id": "git-hk-2",
+              "title": "Git Patch & Submodules",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Git Patch",
+                "Submodules (What and Why use?)",
+                "Adding / Updating Submodules"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "git-b25-cli",
+          "title": "GitHub CLI & GitHub Actions",
+          "tableRef": "Tabela 25",
+          "stageId": "git-s7",
+          "topics": [
+            {
+              "id": "git-cli-1",
+              "title": "GitHub CLI",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Installation and Setup",
+                "Repository management",
+                "Issue Management",
+                "Pull Requests",
+                "Use in Automation"
+              ]
+            },
+            {
+              "id": "git-act-1",
+              "title": "GitHub Actions",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "What are these?",
+                "Usecases",
+                "YAML Syntax",
+                "Workflow Triggers",
+                "Scheduled Workflows",
+                "Workflow Runners",
+                "Workflow Context",
+                "Secrets and Env Vars",
+                "Caching Dependencies",
+                "Storing Artifacts",
+                "Workflow Status",
+                "Marketplace Actions"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "git-b25-adv",
+          "title": "Advanced Git Topics",
+          "tableRef": "Tabela 25",
+          "stageId": "git-s8",
+          "topics": [
+            {
+              "id": "git-adv-1",
+              "title": "Git Reflog",
+              "classification": "Tópico Geral"
+            },
+            {
+              "id": "git-adv-2",
+              "title": "Git Bisect",
+              "classification": "Tópico Geral"
+            },
+            {
+              "id": "git-adv-3",
+              "title": "Git Worktree",
+              "classification": "Tópico Geral"
+            },
+            {
+              "id": "git-adv-4",
+              "title": "Git Attributes",
+              "classification": "Tópico Geral"
+            },
+            {
+              "id": "git-adv-5",
+              "title": "Git LFS",
+              "classification": "Tópico Geral"
+            }
+          ]
+        },
+        {
+          "id": "git-b25-dev",
+          "title": "GitHub Developer Tools",
+          "tableRef": "Tabela 25",
+          "stageId": "git-s9",
+          "topics": [
+            {
+              "id": "git-dev-1",
+              "title": "GitHub API",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "REST API",
+                "GraphQL API"
+              ]
+            },
+            {
+              "id": "git-dev-2",
+              "title": "Creating Apps",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "GitHub Apps",
+                "OAuth Apps"
+              ]
+            },
+            {
+              "id": "git-dev-3",
+              "title": "Webhooks",
+              "classification": "Tópico Geral"
+            }
+          ]
+        },
+        {
+          "id": "git-b25-more",
+          "title": "More GitHub Features",
+          "tableRef": "Tabela 25",
+          "stageId": "git-s10",
+          "topics": [
+            {
+              "id": "git-more-1",
+              "title": "GitHub Pages",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Deploying Static Websites",
+                "Custom Domains",
+                "SSGs"
+              ]
+            },
+            {
+              "id": "git-more-2",
+              "title": "GitHub Education",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Student Developer Pack",
+                "GitHub Classroom",
+                "Campus Program"
+              ]
+            },
+            {
+              "id": "git-more-3",
+              "title": "Ecossistema GitHub",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "GitHub Copilot",
+                "GitHub Models",
+                "GitHub Marketplace",
+                "GitHub Gists",
+                "GitHub Packages",
+                "GitHub Codespaces",
+                "GitHub Security",
+                "GitHub Sponsors"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "git-b25-next",
+          "title": "Continue Learning",
+          "tableRef": "Tabela 25",
+          "stageId": "git-s11",
+          "topics": [
+            {
+              "id": "git-next-1",
+              "title": "Próximas Trilhas",
+              "classification": "Tópico Geral",
+              "subtopics": [
+                "Frontend",
+                "Backend",
+                "DevOps",
+                "Full-stack"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

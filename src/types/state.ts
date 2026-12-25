@@ -1,0 +1,69 @@
+import type { Classification, RoadmapTrack } from './roadmap';
+
+export type TopicStatus = 'pending' | 'studying' | 'completed' | 'review';
+
+export interface PersonalLink {
+  id: string;
+  title: string;
+  url: string;
+}
+
+export interface TopicProgress {
+  status: TopicStatus;
+  completedSubtopics: string[];
+  notes: string;
+  links: PersonalLink[];
+  pinned: boolean;
+  customClassification?: Classification;
+  updatedAt: string;
+}
+
+export interface TrackActivityMetric {
+  topics: number;
+  minutes: number;
+  sessions: number;
+}
+
+export interface DailyActivity {
+  date: string; // YYYY-MM-DD
+  topicsCompleted: number;
+  sessions: number;
+  minutes: number;
+  byTrack: Record<string, TrackActivityMetric>;
+}
+
+export interface StudyTask {
+  id: string;
+  title: string;
+  topicId?: string;
+  trackId?: string;
+  done: boolean;
+  createdAt: string;
+}
+
+export interface UserProfile {
+  name: string;
+  subtitle: string;
+  avatarBase64?: string;
+  dailyGoalMinutes: number;
+  dailyGoalTopics: number;
+  darkMode: boolean;
+}
+
+export interface AppState {
+  schemaVersion: number;
+  profile: UserProfile;
+  progress: Record<string, TopicProgress>;
+  activity: Record<string, DailyActivity>;
+  tasks: StudyTask[];
+  customTracks: RoadmapTrack[];
+  lastManualBackupAt?: string;
+  lastModifiedAt: string;
+}
+
+export interface BackupSnapshot {
+  id: string;
+  createdAt: string;
+  reason: string;
+  state: AppState;
+}
