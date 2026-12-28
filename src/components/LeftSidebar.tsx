@@ -57,7 +57,7 @@ export const LeftSidebar: React.FC<LeftSidebarProps> = ({
       <div className="flex items-center justify-between px-2 mb-8">
         <div className="flex items-center gap-2.5">
           <SparkleLogo size={34} />
-          <span className="font-extrabold text-lg tracking-tight text-[#7C2AE8] dark:text-brand-400">
+          <span className="font-extrabold text-lg tracking-tight text-brand-600 dark:text-brand-400">
             RoadFlow
           </span>
         </div>
@@ -108,8 +108,15 @@ export const LeftSidebar: React.FC<LeftSidebarProps> = ({
           Trilhas Ativas
         </p>
         <div className="space-y-1.5">
-          {allTracks.slice(0, 5).map((track) => {
+          {allTracks.slice(0, 5).map((track, idx) => {
             const stats = getTrackStats(track);
+            const dotClasses = [
+              'bg-brand-600',
+              'bg-brand-500',
+              'bg-brand-400',
+              'bg-brand-700',
+              'bg-brand-300',
+            ];
             return (
               <button
                 key={track.id}
@@ -122,8 +129,7 @@ export const LeftSidebar: React.FC<LeftSidebarProps> = ({
               >
                 <div className="flex items-center gap-2.5 min-w-0">
                   <span
-                    className="w-2.5 h-2.5 rounded-full shrink-0"
-                    style={{ backgroundColor: track.color }}
+                    className={`w-2.5 h-2.5 rounded-full shrink-0 ${dotClasses[idx % dotClasses.length]}`}
                   />
                   <div className="min-w-0">
                     <p className="text-xs font-semibold text-[#111827] dark:text-slate-200 truncate">

@@ -20,7 +20,7 @@ export default defineConfig(({ mode }) => {
                 name: 'RoadFlow — Roadmaps de Tecnologia',
                 short_name: 'RoadFlow',
                 description: 'Acompanhamento offline-first de roadmaps de estudo em tecnologia.',
-                theme_color: '#7C2AE8',
+                theme_color: '#1E1E1E',
                 background_color: '#F5F6FA',
                 display: 'standalone',
                 start_url: '/',

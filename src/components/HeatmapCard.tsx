@@ -37,16 +37,16 @@ export const HeatmapCard: React.FC<{ compact?: boolean }> = ({ compact = false }
     if (value <= 0) return 'bg-[#EEF0F6] dark:bg-slate-800/80';
 
     if (metric === 'minutes') {
-      if (value < 15) return 'bg-[#EDE9FE] dark:bg-brand-900/40';
-      if (value < 30) return 'bg-[#D8B4FE] dark:bg-brand-700/60';
-      if (value < 60) return 'bg-[#A855F7] dark:bg-brand-500';
-      return 'bg-[#7C2AE8] dark:bg-brand-400';
+      if (value < 15) return 'bg-brand-200 dark:bg-brand-900/50';
+      if (value < 30) return 'bg-brand-300 dark:bg-brand-700/70';
+      if (value < 60) return 'bg-brand-500 dark:bg-brand-500';
+      return 'bg-brand-600 dark:bg-brand-400';
     }
 
-    if (value === 1) return 'bg-[#EDE9FE] dark:bg-brand-900/40';
-    if (value === 2) return 'bg-[#D8B4FE] dark:bg-brand-700/60';
-    if (value === 3) return 'bg-[#A855F7] dark:bg-brand-500';
-    return 'bg-[#7C2AE8] dark:bg-brand-400';
+    if (value === 1) return 'bg-brand-200 dark:bg-brand-900/50';
+    if (value === 2) return 'bg-brand-300 dark:bg-brand-700/70';
+    if (value === 3) return 'bg-brand-500 dark:bg-brand-500';
+    return 'bg-brand-600 dark:bg-brand-400';
   };
 
   const openEditModal = (dateKey: string) => {
@@ -190,10 +190,10 @@ export const HeatmapCard: React.FC<{ compact?: boolean }> = ({ compact = false }
         <div className="flex items-center gap-1.5">
           <span>Menos</span>
           <span className="w-2.5 h-2.5 rounded-[2px] bg-[#EEF0F6] dark:bg-slate-800" />
-          <span className="w-2.5 h-2.5 rounded-[2px] bg-[#EDE9FE]" />
-          <span className="w-2.5 h-2.5 rounded-[2px] bg-[#D8B4FE]" />
-          <span className="w-2.5 h-2.5 rounded-[2px] bg-[#A855F7]" />
-          <span className="w-2.5 h-2.5 rounded-[2px] bg-[#7C2AE8]" />
+          <span className="w-2.5 h-2.5 rounded-[2px] bg-brand-200 dark:bg-brand-900/50" />
+          <span className="w-2.5 h-2.5 rounded-[2px] bg-brand-300 dark:bg-brand-700/70" />
+          <span className="w-2.5 h-2.5 rounded-[2px] bg-brand-500" />
+          <span className="w-2.5 h-2.5 rounded-[2px] bg-brand-600" />
           <span>Mais</span>
         </div>
       </div>

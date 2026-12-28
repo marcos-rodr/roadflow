@@ -1,15 +1,16 @@
-import React, { useMemo } from 'react';
+import React, { useMemo, useState } from 'react';
 import {
   Clock,
   Download,
   Moon,
-  MoreVertical,
+  Palette,
   Sun,
   Upload,
 } from 'lucide-react';
 import { Bar, BarChart, ResponsiveContainer, Tooltip, XAxis } from 'recharts';
 import { useApp } from '../context/AppContext';
 import { getLastNDays } from '../utils/date';
+import { ThemePickerModal } from './ThemeSelector';
 
 interface RightSidebarProps {
   onOpenTrack: (trackId: string) => void;
@@ -30,9 +31,11 @@ export const RightSidebar: React.FC<RightSidebarProps> = ({
     globalStats,
     getTrackStats,
     triggerManualBackup,
-    updateProfile,
+    setTheme,
+    activeTheme,
     timer,
   } = useApp();
+  const [showThemePicker, setShowThemePicker] = useState(false);
 
   const initials = (state.profile.name || 'M')
     .split(' ')
@@ -78,11 +81,12 @@ export const RightSidebar: React.FC<RightSidebarProps> = ({
         <h3 className="text-sm font-bold text-[#111827] dark:text-white">Seu Perfil</h3>
         <button
           type="button"
-          onClick={() => updateProfile({ darkMode: !state.profile.darkMode })}
-          title={state.profile.darkMode ? 'Alternar para Modo Claro' : 'Alternar para Modo Escuro'}
-          className="p-1.5 rounded-xl text-[#6B7280] hover:bg-[#F5F6FA] dark:hover:bg-slate-800 transition-colors"
+          onClick={() => setShowThemePicker(true)}
+          title={`Tema atual: ${activeTheme.name} (Clique para escolher)`}
+          className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl text-[11px] font-semibold text-brand-700 dark:text-brand-300 bg-brand-50 dark:bg-brand-950/60 border border-brand-200 dark:border-brand-800/60 hover:border-brand-400 transition-colors"
         >
-          {state.profile.darkMode ? <Sun className="w-4 h-4" /> : <MoreVertical className="w-4 h-4" />}
+          <Palette className="w-3.5 h-3.5" />
+          <span>Temas</span>
         </button>
       </div>
 
@@ -113,8 +117,8 @@ export const RightSidebar: React.FC<RightSidebarProps> = ({
             />
             <defs>
               <linearGradient id="profileGrad" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stopColor="#7C2AE8" />
-                <stop offset="100%" stopColor="#9333EA" />
+                <stop offset="0%" stopColor="rgb(var(--brand-600))" />
+                <stop offset="100%" stopColor="rgb(var(--brand-400))" />
               </linearGradient>
             </defs>
           </svg>
@@ -175,11 +179,21 @@ export const RightSidebar: React.FC<RightSidebarProps> = ({
           </button>
           <button
             type="button"
-            onClick={() => updateProfile({ darkMode: !state.profile.darkMode })}
-            title="Alternar tema"
+            onClick={() =>
+              setTheme(activeTheme.category === 'dark' ? 'roadflow-light' : 'roadflow-dark')
+            }
+            title={
+              activeTheme.category === 'dark'
+                ? 'Alternar rápido para Claro'
+                : 'Alternar rápido para Escuro'
+            }
             className="w-10 h-10 rounded-full border border-borderSubtle dark:border-slate-700 flex items-center justify-center text-[#4B5563] dark:text-slate-300 hover:border-brand-400 hover:text-brand-600 transition-colors"
           >
-            {state.profile.darkMode ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+            {activeTheme.category === 'dark' ? (
+              <Sun className="w-4 h-4" />
+            ) : (
+              <Moon className="w-4 h-4" />
+            )}
           </button>
         </div>
       </div>
@@ -204,7 +218,7 @@ export const RightSidebar: React.FC<RightSidebarProps> = ({
                 tick={{ fontSize: 10, fill: '#9CA3AF' }}
               />
               <Tooltip
-                cursor={{ fill: 'rgba(124, 42, 232, 0.06)' }}
+                cursor={{ fill: 'rgb(var(--brand-600) / 0.08)' }}
                 contentStyle={{
                   borderRadius: '12px',
                   border: 'none',
@@ -212,16 +226,25 @@ export const RightSidebar: React.FC<RightSidebarProps> = ({
                   fontSize: '11px',
                 }}
               />
-              {allTracks.slice(0, 5).map((tr, idx) => (
-                <Bar
-                  key={tr.id}
-                  dataKey={tr.id}
-                  name={tr.shortTag}
-                  stackId="a"
-                  fill={tr.color}
-                  radius={idx === Math.min(allTracks.length, 5) - 1 ? [6, 6, 0, 0] : [0, 0, 0, 0]}
-                />
-              ))}
+              {allTracks.slice(0, 5).map((tr, idx) => {
+                const barColors = [
+                  'rgb(var(--brand-600))',
+                  'rgb(var(--brand-500))',
+                  'rgb(var(--brand-400))',
+                  'rgb(var(--brand-700))',
+                  'rgb(var(--brand-300))',
+                ];
+                return (
+                  <Bar
+                    key={tr.id}
+                    dataKey={tr.id}
+                    name={tr.shortTag}
+                    stackId="a"
+                    fill={barColors[idx % barColors.length]}
+                    radius={idx === Math.min(allTracks.length, 5) - 1 ? [6, 6, 0, 0] : [0, 0, 0, 0]}
+                  />
+                );
+              })}
             </BarChart>
           </ResponsiveContainer>
         </div>
@@ -237,8 +260,15 @@ export const RightSidebar: React.FC<RightSidebarProps> = ({
         </div>
 
         <div className="space-y-2.5">
-          {allTracks.slice(0, 5).map((track) => {
+          {allTracks.slice(0, 5).map((track, idx) => {
             const st = getTrackStats(track);
+            const avatarClasses = [
+              'bg-brand-600',
+              'bg-brand-500',
+              'bg-brand-700',
+              'bg-brand-400',
+              'bg-brand-800',
+            ];
             return (
               <div
                 key={track.id}
@@ -246,8 +276,9 @@ export const RightSidebar: React.FC<RightSidebarProps> = ({
               >
                 <div className="flex items-center gap-2.5 min-w-0">
                   <div
-                    className="w-8 h-8 rounded-full flex items-center justify-center text-white text-[10px] font-bold shrink-0"
-                    style={{ backgroundColor: track.color }}
+                    className={`w-8 h-8 rounded-full flex items-center justify-center text-white text-[10px] font-bold shrink-0 ${
+                      avatarClasses[idx % avatarClasses.length]
+                    }`}
                   >
                     {track.shortTag.slice(0, 2)}
                   </div>
@@ -280,6 +311,8 @@ export const RightSidebar: React.FC<RightSidebarProps> = ({
           Ver Todas
         </button>
       </div>
+
+      <ThemePickerModal open={showThemePicker} onClose={() => setShowThemePicker(false)} />
     </aside>
   );
 };

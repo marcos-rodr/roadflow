@@ -6,10 +6,12 @@ import type {
   BackupSnapshot,
   DailyActivity,
   StudyTask,
+  ThemeId,
   TopicProgress,
   TopicStatus,
   UserProfile,
 } from '../types/state';
+import { applyThemeToDocument, getThemeById, type AppTheme } from '../themes/themes';
 import {
   createInitialState,
   createSnapshot,
@@ -73,6 +75,8 @@ interface AppContextValue {
   toggleTask: (taskId: string) => void;
   deleteTask: (taskId: string) => void;
   updateProfile: (patch: Partial<UserProfile>) => void;
+  activeTheme: AppTheme;
+  setTheme: (themeId: ThemeId) => void;
   addCustomTrack: (track: RoadmapTrack) => void;
   addCustomTopic: (trackId: string, blockId: string, topic: RoadmapTopic) => void;
   triggerManualBackup: () => void;
@@ -133,14 +137,26 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     };
   }, [state, loaded]);
 
+  const activeTheme = useMemo(
+    () => getThemeById(state.profile.theme, state.profile.darkMode),
+    [state.profile.theme, state.profile.darkMode]
+  );
+
   useEffect(() => {
-    const root = document.documentElement;
-    if (state.profile.darkMode) {
-      root.classList.add('dark');
-    } else {
-      root.classList.remove('dark');
-    }
-  }, [state.profile.darkMode]);
+    applyThemeToDocument(activeTheme);
+  }, [activeTheme]);
+
+  const setTheme = (themeId: ThemeId) => {
+    const next = getThemeById(themeId, state.profile.darkMode);
+    setState((prev) => ({
+      ...prev,
+      profile: {
+        ...prev.profile,
+        theme: next.id,
+        darkMode: next.category === 'dark',
+      },
+    }));
+  };
 
   // Pomodoro tick
   useEffect(() => {
@@ -529,6 +545,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         toggleTask,
         deleteTask,
         updateProfile,
+        activeTheme,
+        setTheme,
         addCustomTrack,
         addCustomTopic,
         triggerManualBackup,

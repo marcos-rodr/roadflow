@@ -6,6 +6,7 @@ import {
   FileSpreadsheet,
   FileText,
   History,
+  Palette,
   RotateCcw,
   Settings,
   Trash2,
@@ -19,6 +20,7 @@ import {
   validateBackupJson,
   type BackupValidationResult,
 } from '../utils/export';
+import { ThemeGrid } from './ThemeSelector';
 
 export const BackupSettingsView: React.FC<{ mode: 'settings' | 'backup' }> = ({ mode }) => {
   const {
@@ -80,8 +82,8 @@ export const BackupSettingsView: React.FC<{ mode: 'settings' | 'backup' }> = ({ 
 
       {/* Backup reminder banner */}
       {showBackupReminder && (
-        <div className="flex flex-wrap items-center justify-between gap-3 p-4 rounded-2xl bg-brand-50 dark:bg-brand-950/30 border border-brand-200 dark:border-brand-800/50">
-          <div className="text-xs text-brand-800 dark:text-brand-200">
+        <div className="theme-callout flex flex-wrap items-center justify-between gap-3 p-4 rounded-2xl">
+          <div className="text-xs font-medium">
             <strong>Lembrete de Backup:</strong>{' '}
             {daysWithoutBackup === null
               ? 'Você ainda não exportou um backup manual neste dispositivo.'
@@ -182,15 +184,20 @@ export const BackupSettingsView: React.FC<{ mode: 'settings' | 'backup' }> = ({ 
               )}
             </div>
 
-            <label className="flex items-center gap-2 cursor-pointer text-xs font-semibold">
-              <input
-                type="checkbox"
-                checked={state.profile.darkMode}
-                onChange={(e) => updateProfile({ darkMode: e.target.checked })}
-                className="w-4 h-4 accent-[#7C2AE8]"
-              />
-              <span>Modo Escuro (Dark Mode Roxo)</span>
-            </label>
+            <div className="text-xs text-[#6B7280] dark:text-slate-400">
+              Escolha um tema na seção abaixo
+            </div>
+          </div>
+
+          {/* VS Code-inspired Theme Selector */}
+          <div className="pt-4 border-t border-borderSubtle dark:border-slate-800 space-y-4">
+            <div className="flex items-center gap-2">
+              <Palette className="w-4 h-4 text-brand-600" />
+              <h3 className="text-sm font-bold text-[#111827] dark:text-white">
+                Temas & Aparência (Inspirado no VS Code)
+              </h3>
+            </div>
+            <ThemeGrid />
           </div>
         </div>
       )}

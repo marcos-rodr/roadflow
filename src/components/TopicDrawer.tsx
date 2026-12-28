@@ -211,7 +211,7 @@ export const TopicDrawer: React.FC<TopicDrawerProps> = ({
                         type="checkbox"
                         checked={checked}
                         onChange={() => toggleSubtopic(topic.id, sub)}
-                        className="w-4 h-4 accent-[#7C2AE8] rounded"
+                        className="w-4 h-4 accent-brand-600 rounded"
                       />
                       <span
                         className={`text-sm ${
@@ -230,7 +230,7 @@ export const TopicDrawer: React.FC<TopicDrawerProps> = ({
           )}
 
           {/* Study Session & Pomodoro */}
-          <div className="bg-gradient-to-br from-brand-50 to-white dark:from-brand-950/30 dark:to-[#1E1A2D] rounded-2xl p-4 border border-brand-200/70 dark:border-brand-800/40">
+          <div className="bg-brand-50/80 dark:bg-brand-950/50 rounded-2xl p-4 border border-brand-200 dark:border-brand-800/60">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div>
                 <h3 className="text-xs font-bold uppercase tracking-wider text-brand-700 dark:text-brand-300 flex items-center gap-1.5">

@@ -41,6 +41,17 @@ export interface StudyTask {
   createdAt: string;
 }
 
+export type ThemeId =
+  | 'roadflow-light'
+  | 'vscode-light'
+  | 'catppuccin-latte'
+  | 'roadflow-dark'
+  | 'vscode-dark'
+  | 'dracula'
+  | 'tokyo-night'
+  | 'one-dark'
+  | 'nord';
+
 export interface UserProfile {
   name: string;
   subtitle: string;
@@ -48,6 +59,7 @@ export interface UserProfile {
   dailyGoalMinutes: number;
   dailyGoalTopics: number;
   darkMode: boolean;
+  theme?: ThemeId;
 }
 
 export interface AppState {

@@ -2,16 +2,98 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --bg-canvas: 245 246 250;
+  --bg-surface: 255 255 255;
+  --bg-surface-alt: 245 246 250;
+  --border-subtle: 238 240 246;
+  --text-primary: 17 24 39;
+  --text-secondary: 75 85 99;
+  --text-muted: 107 114 128;
+  --callout-bg: #F5F0FF;
+  --callout-border: #DDD6FE;
+  --callout-text: #3B2D5E;
+  --callout-icon: #7C2AE8;
+  --hero-from: #7C2AE8;
+  --hero-to: #9333EA;
+  --brand-50: 250 245 255;
+  --brand-100: 243 232 255;
+  --brand-200: 237 233 254;
+  --brand-300: 216 180 254;
+  --brand-400: 192 132 252;
+  --brand-500: 147 51 234;
+  --brand-600: 124 42 232;
+  --brand-700: 109 40 217;
+  --brand-800: 91 33 182;
+  --brand-900: 76 29 149;
+  --brand-950: 46 16 101;
+}
+
+.dark {
+  --bg-canvas: 15 13 21;
+  --bg-surface: 23 20 34;
+  --bg-surface-alt: 32 28 48;
+  --border-subtle: 46 40 68;
+  --text-primary: 243 244 246;
+  --text-secondary: 203 213 225;
+  --text-muted: 148 163 184;
+  --callout-bg: #1E1930;
+  --callout-border: #4C2D82;
+  --callout-text: #E2DCF5;
+  --callout-icon: #C084FC;
+  --hero-from: #6D28D9;
+  --hero-to: #9333EA;
+}
+
 @layer base {
   body {
     font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
-    background-color: #f5f6fa;
-    color: #111827;
+    background-color: rgb(var(--bg-canvas));
+    color: rgb(var(--text-primary));
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+}
+
+@layer components {
+  .theme-callout {
+    background-color: var(--callout-bg);
+    border: 1px solid var(--callout-border);
+    border-left-width: 3px;
+    border-left-color: var(--callout-icon);
+    color: var(--callout-text);
   }
 
-  .dark body {
-    background-color: #0f0d15;
-    color: #f3f4f6;
+  .theme-callout-icon {
+    color: var(--callout-icon);
+  }
+
+  /* When a non-default theme is active, unify hardcoded surface backgrounds */
+  html[data-theme] .bg-white.dark\:bg-\[\#171422\],
+  html[data-theme] .bg-white.dark\:bg-\[\#1E1A2D\] {
+    background-color: rgb(var(--bg-surface));
+    border-color: rgb(var(--border-subtle));
+  }
+
+  html[data-theme] .bg-canvas {
+    background-color: rgb(var(--bg-canvas));
+  }
+
+  html[data-theme] .bg-\[\#F5F6FA\] {
+    background-color: rgb(var(--bg-surface-alt));
+  }
+
+  html[data-theme].dark .dark\:bg-slate-800,
+  html[data-theme].dark .dark\:bg-slate-800\/40,
+  html[data-theme].dark .dark\:bg-slate-800\/50,
+  html[data-theme].dark .dark\:bg-slate-800\/70,
+  html[data-theme].dark .dark\:bg-slate-800\/80 {
+    background-color: rgb(var(--bg-surface-alt));
+  }
+
+  html[data-theme].dark .dark\:border-slate-800,
+  html[data-theme].dark .dark\:border-slate-800\/80,
+  html[data-theme].dark .dark\:border-slate-700 {
+    border-color: rgb(var(--border-subtle));
   }
 }
 
@@ -26,10 +108,10 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(124, 42, 232, 0.2);
+  background: rgb(var(--brand-600) / 0.25);
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(124, 42, 232, 0.4);
+  background: rgb(var(--brand-600) / 0.45);
 }

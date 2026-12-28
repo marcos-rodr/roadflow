@@ -163,7 +163,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
   return (
     <div className="space-y-6">
       {/* Hero Banner */}
-      <div className="relative overflow-hidden rounded-2xl bg-gradient-to-r from-[#7C2AE8] to-[#9333EA] p-6 sm:p-7 text-white shadow-cardHover">
+      <div className="relative overflow-hidden rounded-2xl bg-gradient-to-r from-brand-600 to-brand-500 p-6 sm:p-7 text-white shadow-cardHover">
         {/* Translucent decorative sparkles */}
         <svg
           className="absolute right-8 -top-4 w-40 h-40 text-white/10 pointer-events-none"
@@ -274,10 +274,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                 <div>
                   {/* Minimalist visual banner at top */}
                   <div
-                    className="relative h-24 rounded-xl p-3 flex items-end justify-between overflow-hidden mb-3"
-                    style={{
-                      background: `linear-gradient(135deg, ${card.track.color}, #4C1D95)`,
-                    }}
+                    className="relative h-24 rounded-xl p-3 flex items-end justify-between overflow-hidden mb-3 bg-gradient-to-br from-brand-500 via-brand-600 to-brand-800"
                   >
                     <span className="text-white/90 text-xs font-bold tracking-wide">
                       Etapa {card.stageOrder} de {card.totalStages}
@@ -306,7 +303,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                 <div className="mt-3">
                   <div className="w-full h-1.5 rounded-full bg-[#EEF0F6] dark:bg-slate-800 overflow-hidden">
                     <div
-                      className="h-full rounded-full bg-gradient-to-r from-[#7C2AE8] to-[#9333EA] transition-all duration-300"
+                      className="h-full rounded-full bg-gradient-to-r from-brand-600 to-brand-500 transition-all duration-300"
                       style={{ width: `${card.percent}%` }}
                     />
                   </div>

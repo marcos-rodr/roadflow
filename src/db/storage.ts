@@ -17,6 +17,7 @@ export function createInitialState(): AppState {
       dailyGoalMinutes: 30,
       dailyGoalTopics: 1,
       darkMode: false,
+      theme: 'roadflow-light',
     },
     progress: {},
     activity: {},

@@ -278,21 +278,21 @@ export const TracksView: React.FC<TracksViewProps> = ({
             {track.notes?.map((n, i) => (
               <div
                 key={i}
-                className="flex items-start gap-2 text-xs text-[#4B5563] dark:text-slate-300 bg-brand-50/70 dark:bg-brand-950/30 px-3 py-2 rounded-xl"
+                className="theme-callout flex items-start gap-2.5 text-xs leading-relaxed px-3.5 py-2.5 rounded-xl shadow-xs"
               >
-                <Info className="w-4 h-4 text-brand-600 shrink-0 mt-0.5" />
-                <span>{n}</span>
+                <Info className="w-4 h-4 theme-callout-icon shrink-0 mt-0.5" />
+                <span className="font-medium">{n}</span>
               </div>
             ))}
             {track.recommendations && (
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                 {track.recommendations.map((rec, i) => (
                   <div
                     key={i}
-                    className="text-xs bg-[#F5F6FA] dark:bg-slate-800/50 px-3 py-2 rounded-xl"
+                    className="text-xs bg-[#F5F6FA] dark:bg-slate-800/70 border border-borderSubtle dark:border-slate-700/80 px-3.5 py-2.5 rounded-xl"
                   >
                     <strong className="text-brand-700 dark:text-brand-300">{rec.label}:</strong>{' '}
-                    <span className="text-[#4B5563] dark:text-slate-300">{rec.value}</span>
+                    <span className="text-[#374151] dark:text-slate-200">{rec.value}</span>
                   </div>
                 ))}
               </div>

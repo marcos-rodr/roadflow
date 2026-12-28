@@ -3,7 +3,7 @@ import React from 'react';
 export const SparkleLogo: React.FC<{ size?: number }> = ({ size = 36 }) => (
   <div
     style={{ width: size, height: size }}
-    className="rounded-full bg-gradient-to-br from-[#7C2AE8] to-[#9333EA] flex items-center justify-center shadow-sm shrink-0"
+    className="rounded-full bg-gradient-to-br from-brand-600 to-brand-500 flex items-center justify-center shadow-sm shrink-0"
   >
     <svg
       viewBox="0 0 24 24"

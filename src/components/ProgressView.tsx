@@ -192,7 +192,7 @@ export const ProgressView: React.FC = () => {
                   </div>
                   <div className="w-full h-2 rounded-full bg-[#EEF0F6] dark:bg-slate-800 overflow-hidden">
                     <div
-                      className="h-full rounded-full bg-gradient-to-r from-[#7C2AE8] to-[#9333EA] transition-all duration-300"
+                      className="h-full rounded-full bg-gradient-to-r from-brand-600 to-brand-500 transition-all duration-300"
                       style={{ width: `${pct}%` }}
                     />
                   </div>
@@ -215,7 +215,7 @@ export const ProgressView: React.FC = () => {
               key={ach.title}
               className={`p-3.5 rounded-2xl border transition-all ${
                 ach.unlocked
-                  ? 'bg-brand-50/70 dark:bg-brand-950/30 border-brand-200 dark:border-brand-800/50'
+                  ? 'bg-brand-50 dark:bg-brand-950/50 border-brand-200 dark:border-brand-700/60'
                   : 'bg-[#F5F6FA] dark:bg-slate-800/40 border-transparent opacity-60'
               }`}
             >
