@@ -4,17 +4,20 @@ import {
   BookOpen,
   CheckSquare,
   Database,
+  GraduationCap,
   LayoutDashboard,
   Map,
   Settings,
   X,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
+import { useCourses } from '../context/CourseContext';
 import { SparkleLogo } from './ui/SparkleLogo';
 
 export type NavTab =
   | 'dashboard'
   | 'tracks'
+  | 'courses'
   | 'progress'
   | 'tasks'
   | 'notes'
@@ -25,6 +28,7 @@ interface LeftSidebarProps {
   activeTab: NavTab;
   onSelectTab: (tab: NavTab) => void;
   onSelectTrack: (trackId: string) => void;
+  onSelectCourse?: (courseId: string) => void;
   mobileOpen: boolean;
   onCloseMobile: () => void;
 }
@@ -33,14 +37,17 @@ export const LeftSidebar: React.FC<LeftSidebarProps> = ({
   activeTab,
   onSelectTab,
   onSelectTrack,
+  onSelectCourse,
   mobileOpen,
   onCloseMobile,
 }) => {
   const { allTracks, getTrackStats } = useApp();
+  const { courses, getCourseMetrics } = useCourses();
 
   const mainNav: { id: NavTab; label: string; icon: React.ReactNode }[] = [
     { id: 'dashboard', label: 'Dashboard', icon: <LayoutDashboard className="w-4 h-4" /> },
     { id: 'tracks', label: 'Trilhas', icon: <Map className="w-4 h-4" /> },
+    { id: 'courses', label: 'Cursos Locais', icon: <GraduationCap className="w-4 h-4" /> },
     { id: 'progress', label: 'Progresso & Heatmap', icon: <Activity className="w-4 h-4" /> },
     { id: 'tasks', label: 'Tarefas & Revisão', icon: <CheckSquare className="w-4 h-4" /> },
     { id: 'notes', label: 'Notas & Recursos', icon: <BookOpen className="w-4 h-4" /> },
@@ -108,7 +115,7 @@ export const LeftSidebar: React.FC<LeftSidebarProps> = ({
           Trilhas Ativas
         </p>
         <div className="space-y-1.5">
-          {allTracks.slice(0, 5).map((track, idx) => {
+          {allTracks.map((track, idx) => {
             const stats = getTrackStats(track);
             const dotClasses = [
               'bg-brand-600',
@@ -147,6 +154,47 @@ export const LeftSidebar: React.FC<LeftSidebarProps> = ({
             );
           })}
         </div>
+
+        {/* CURSOS LOCAIS */}
+        {courses.length > 0 && (
+          <div className="mt-5">
+            <p className="px-3 mb-2 text-[11px] font-bold uppercase tracking-wider text-[#9CA3AF] dark:text-slate-500">
+              Cursos Locais
+            </p>
+            <div className="space-y-1.5">
+              {courses.map((course) => {
+                const cm = getCourseMetrics(course);
+                return (
+                  <button
+                    key={course.id}
+                    type="button"
+                    onClick={() => {
+                      onSelectCourse?.(course.id);
+                      onSelectTab('courses');
+                      onCloseMobile();
+                    }}
+                    className="w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl hover:bg-[#F5F6FA] dark:hover:bg-slate-800/60 transition-colors text-left"
+                  >
+                    <div className="flex items-center gap-2.5 min-w-0">
+                      <span className="w-2.5 h-2.5 rounded-full shrink-0 bg-emerald-500" />
+                      <div className="min-w-0">
+                        <p className="text-xs font-semibold text-[#111827] dark:text-slate-200 truncate">
+                          {course.name}
+                        </p>
+                        <p className="text-[10px] text-[#6B7280] dark:text-slate-400 truncate">
+                          {cm.completedLessons}/{cm.totalLessons} aulas
+                        </p>
+                      </div>
+                    </div>
+                    <span className="text-[11px] font-bold text-brand-600 dark:text-brand-300 shrink-0">
+                      {cm.percent}%
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        )}
       </div>
 
       {/* CONFIGURAÇÕES */}

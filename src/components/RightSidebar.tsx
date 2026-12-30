@@ -226,7 +226,7 @@ export const RightSidebar: React.FC<RightSidebarProps> = ({
                   fontSize: '11px',
                 }}
               />
-              {allTracks.slice(0, 5).map((tr, idx) => {
+              {allTracks.map((tr, idx) => {
                 const barColors = [
                   'rgb(var(--brand-600))',
                   'rgb(var(--brand-500))',
@@ -241,7 +241,7 @@ export const RightSidebar: React.FC<RightSidebarProps> = ({
                     name={tr.shortTag}
                     stackId="a"
                     fill={barColors[idx % barColors.length]}
-                    radius={idx === Math.min(allTracks.length, 5) - 1 ? [6, 6, 0, 0] : [0, 0, 0, 0]}
+                    radius={idx === allTracks.length - 1 ? [6, 6, 0, 0] : [0, 0, 0, 0]}
                   />
                 );
               })}
@@ -260,7 +260,7 @@ export const RightSidebar: React.FC<RightSidebarProps> = ({
         </div>
 
         <div className="space-y-2.5">
-          {allTracks.slice(0, 5).map((track, idx) => {
+          {allTracks.map((track, idx) => {
             const st = getTrackStats(track);
             const avatarClasses = [
               'bg-brand-600',

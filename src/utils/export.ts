@@ -68,6 +68,7 @@ export function validateBackupJson(rawText: string): BackupValidationResult {
         activity: data.activity || {},
         tasks: Array.isArray(data.tasks) ? data.tasks : [],
         customTracks: Array.isArray(data.customTracks) ? data.customTracks : [],
+        coursesData: data.coursesData,
         lastManualBackupAt: data.lastManualBackupAt,
         lastModifiedAt: data.lastModifiedAt || new Date().toISOString(),
       },
@@ -119,12 +120,47 @@ export function mergeAppStates(current: AppState, incoming: AppState): AppState 
     if (!customTrackMap.has(tr.id)) customTrackMap.set(tr.id, tr);
   }
 
+  const mergedCoursesData = (() => {
+    if (!incoming.coursesData) return current.coursesData;
+    if (!current.coursesData) return incoming.coursesData;
+    const courseMap = new Map(current.coursesData.courses.map((c) => [c.id, c]));
+    for (const c of incoming.coursesData.courses || []) {
+      if (!courseMap.has(c.id)) courseMap.set(c.id, c);
+    }
+    const mergedLessonProgress = { ...current.coursesData.lessonProgress };
+    for (const [lid, lp] of Object.entries(incoming.coursesData.lessonProgress || {})) {
+      const cur = mergedLessonProgress[lid];
+      if (!cur || lp.updatedAt > cur.updatedAt) {
+        mergedLessonProgress[lid] = lp;
+      }
+    }
+    const mergedCourseActivity = { ...current.coursesData.courseActivity };
+    for (const [cid, days] of Object.entries(incoming.coursesData.courseActivity || {})) {
+      mergedCourseActivity[cid] = { ...(mergedCourseActivity[cid] || {}), ...days };
+    }
+    return {
+      ...current.coursesData,
+      courses: Array.from(courseMap.values()),
+      lessonProgress: mergedLessonProgress,
+      courseActivity: mergedCourseActivity,
+      lastOpenedByCourse: {
+        ...current.coursesData.lastOpenedByCourse,
+        ...(incoming.coursesData.lastOpenedByCourse || {}),
+      },
+      appliedHistoricalSeeds: {
+        ...(current.coursesData.appliedHistoricalSeeds || {}),
+        ...(incoming.coursesData.appliedHistoricalSeeds || {}),
+      },
+    };
+  })();
+
   return {
     ...current,
     progress: mergedProgress,
     activity: mergedActivity,
     tasks: Array.from(taskMap.values()),
     customTracks: Array.from(customTrackMap.values()),
+    coursesData: mergedCoursesData,
     lastModifiedAt: new Date().toISOString(),
   };
 }

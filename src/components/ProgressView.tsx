@@ -39,7 +39,7 @@ export const ProgressView: React.FC = () => {
       const [, m, d] = dateKey.split('-');
       const row: Record<string, string | number> = { date: `${d}/${m}` };
       let hasBreakdown = false;
-      for (const tr of allTracks.slice(0, 5)) {
+      for (const tr of allTracks) {
         const val = act?.byTrack?.[tr.id]?.topics || 0;
         if (val > 0) hasBreakdown = true;
         row[tr.id] = val;
@@ -155,14 +155,14 @@ export const ProgressView: React.FC = () => {
                 <XAxis dataKey="date" tick={{ fontSize: 10, fill: '#9CA3AF' }} axisLine={false} tickLine={false} />
                 <YAxis allowDecimals={false} tick={{ fontSize: 10, fill: '#9CA3AF' }} axisLine={false} tickLine={false} />
                 <Tooltip />
-                {allTracks.slice(0, 5).map((tr, idx) => (
+                {allTracks.map((tr, idx) => (
                   <Bar
                     key={tr.id}
                     dataKey={tr.id}
                     name={tr.shortTag}
                     stackId="a"
                     fill={tr.color}
-                    radius={idx === Math.min(allTracks.length, 5) - 1 ? [6, 6, 0, 0] : [0, 0, 0, 0]}
+                    radius={idx === allTracks.length - 1 ? [6, 6, 0, 0] : [0, 0, 0, 0]}
                   />
                 ))}
               </BarChart>

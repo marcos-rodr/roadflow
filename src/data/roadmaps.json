@@ -2989,6 +2989,1084 @@
           ]
         }
       ]
+    },
+    {
+      "id": "eletromagnetismo",
+      "slug": "eletromagnetismo",
+      "name": "Eletromagnetismo",
+      "shortTag": "ELETROMAG",
+      "description": "Ementa da disciplina de Eletromagnetismo: fundamentos matemáticos, eletrostática, magnetostática, equações de Maxwell, campos variantes no tempo, ondas eletromagnéticas, linhas de transmissão e antenas.",
+      "color": "#8B5CF6",
+      "stages": [
+        {
+          "id": "em-s1",
+          "order": 1,
+          "title": "1. Fundamentos Matemáticos"
+        },
+        {
+          "id": "em-s2",
+          "order": 2,
+          "title": "2. Eletrostática"
+        },
+        {
+          "id": "em-s3",
+          "order": 3,
+          "title": "3. Magnetostática"
+        },
+        {
+          "id": "em-s4",
+          "order": 4,
+          "title": "4. Equações de Maxwell e Campos Variantes no Tempo"
+        },
+        {
+          "id": "em-s5",
+          "order": 5,
+          "title": "5. Ondas Eletromagnéticas, Linhas de Transmissão e Antenas",
+          "highlight": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "em-b1-fundamentos",
+          "title": "1. Fundamentos Matemáticos",
+          "stageId": "em-s1",
+          "topics": [
+            {
+              "id": "em-1-1",
+              "title": "Introdução à disciplina",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "em-1-2",
+              "title": "Revisão de Álgebra Linear",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "em-1-3",
+              "title": "Revisão de Cálculo Vetorial",
+              "classification": "Recomendado"
+            }
+          ]
+        },
+        {
+          "id": "em-b2-eletrostatica",
+          "title": "2. Eletrostática",
+          "stageId": "em-s2",
+          "topics": [
+            {
+              "id": "em-2-1",
+              "title": "Introdução à Eletrostática",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "em-2-2",
+              "title": "Lei de Coulomb e Lei de Gauss",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "em-2-3",
+              "title": "Campo Elétrico",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "em-2-4",
+              "title": "Potencial Elétrico",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "em-2-5",
+              "title": "Condições de Fronteira",
+              "classification": "Recomendado"
+            }
+          ]
+        },
+        {
+          "id": "em-b3-magnetostatica",
+          "title": "3. Magnetostática",
+          "stageId": "em-s3",
+          "topics": [
+            {
+              "id": "em-3-1",
+              "title": "Introdução à Magnetostática",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "em-3-2",
+              "title": "Magnetismo e Lei de Biot-Savart",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "em-3-3",
+              "title": "Campos magnéticos em meios materiais",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "em-3-4",
+              "title": "Dispositivos magnéticos",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "em-3-5",
+              "title": "Lei de Ampère, Lei de Gauss e condições de fronteira",
+              "classification": "Recomendado"
+            }
+          ]
+        },
+        {
+          "id": "em-b4-maxwell",
+          "title": "4. Equações de Maxwell e Campos Variantes no Tempo",
+          "stageId": "em-s4",
+          "topics": [
+            {
+              "id": "em-4-1",
+              "title": "Equações de Maxwell: formas diferenciais e integrais",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "em-4-2",
+              "title": "Lei de Faraday",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "em-4-3",
+              "title": "Força eletromotriz",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "em-4-4",
+              "title": "Corrente de deslocamento",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "em-4-5",
+              "title": "Formas finais das Equações de Maxwell",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "em-4-6",
+              "title": "Campos harmônicos no tempo",
+              "classification": "Recomendado"
+            }
+          ]
+        },
+        {
+          "id": "em-b5-ondas",
+          "title": "5. Ondas Eletromagnéticas, Linhas de Transmissão e Antenas",
+          "stageId": "em-s5",
+          "topics": [
+            {
+              "id": "em-5-1",
+              "title": "Propagação de Ondas Eletromagnéticas (no vácuo e em meios materiais)",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "em-5-2",
+              "title": "Simulação e aplicações de ondas eletromagnéticas",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "em-5-3",
+              "title": "Análise do parâmetro S",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "em-5-4",
+              "title": "Linhas de transmissão",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "em-5-5",
+              "title": "Antenas: parâmetros, antenas de microfita, projeto e simulação",
+              "classification": "Recomendado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fme",
+      "slug": "fme",
+      "name": "Matemática & FME (Engenharia de Computação)",
+      "shortTag": "FME",
+      "description": "Guia Completo de Matemática para Engenharia de Computação: roteiro cirúrgico da coleção Fundamentos de Matemática Elementar (FME), Álgebra Linear, Cálculo 1, Cálculo 2 e EDO com foco na transição para o 6º Período e disciplinas profissionalizantes (6º ao 10º Período).",
+      "color": "#6366F1",
+      "notes": [
+        "Regra do corte nos exercícios do FME: o objetivo é ganhar velocidade algébrica e zerar erros de sinal, não resolver problemas de olimpíada. Faça os exemplos resolvidos e os primeiros 40% a 50% dos exercícios propostos de cada seção.",
+        "Ordem de ataque imediata (pré-6º período): limpe a Álgebra Fundamental (3 a 5 dias) → FME Vol. 2 (Logaritmos) → FME Vol. 3 (Trigonometria) → FME Vol. 6 (Complexos e Polinômios)."
+      ],
+      "recommendations": [
+        {
+          "label": "Revisão paralela — Controle Clássico (6º Período)",
+          "value": "Revise EDO (Transformada de Laplace e 2ª ordem) + frações parciais."
+        },
+        {
+          "label": "Revisão paralela — Engenharia Eletromagnética (6º Período)",
+          "value": "Revise Cálculo 2 (coordenadas cilíndricas/esféricas, gradiente, divergente, rotacional, Gauss e Stokes) + FME Vol. 10 (esferas e cilindros)."
+        },
+        {
+          "label": "Revisão paralela — Princípios de Comunicações (6º Período)",
+          "value": "Revise Séries de Fourier, integrais por partes e identidades trigonométricas (prostaférese)."
+        },
+        {
+          "label": "Preparação para 7º e 8º Períodos (Férias)",
+          "value": "Consolide Álgebra Linear (matrizes, transformações, autovalores, mínimos quadrados) e FME Vol. 5 (Probabilidade e Bayes) para Inteligência Artificial, Computação Gráfica, Comunicações Digitais e Visão Computacional."
+        }
+      ],
+      "stages": [
+        {
+          "id": "fme-s1",
+          "order": 1,
+          "title": "Pré-requisito Zero: Álgebra Fundamental"
+        },
+        {
+          "id": "fme-s2",
+          "order": 2,
+          "title": "Nível 1: FME Imediata (6º Período)",
+          "highlight": true
+        },
+        {
+          "id": "fme-s3",
+          "order": 3,
+          "title": "Nível 2: FME Base Avançada (7º ao 9º)"
+        },
+        {
+          "id": "fme-s4",
+          "order": 4,
+          "title": "Nível 3: FME Revisão Cirúrgica & Consulta"
+        },
+        {
+          "id": "fme-s5",
+          "order": 5,
+          "title": "Álgebra Linear"
+        },
+        {
+          "id": "fme-s6",
+          "order": 6,
+          "title": "Cálculo 1 (Uma Variável)"
+        },
+        {
+          "id": "fme-s7",
+          "order": 7,
+          "title": "Cálculo 2 (Várias Variáveis)"
+        },
+        {
+          "id": "fme-s8",
+          "order": 8,
+          "title": "EDO, Laplace e Séries de Fourier",
+          "highlight": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "fme-b1-algebra",
+          "title": "Pré-requisito Zero: Álgebra Fundamental",
+          "tableRef": "3 a 5 dias",
+          "stageId": "fme-s1",
+          "note": "Antes de avançar para os volumes do FME, garanta fluência automática em manipulação algébrica.",
+          "topics": [
+            {
+              "id": "fme-0-1",
+              "title": "Produtos notáveis e fatoração",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Fator comum em evidência",
+                "Agrupamento",
+                "Diferença de quadrados (a² - b²)",
+                "Trinômio quadrado perfeito",
+                "Soma e diferença de cubos"
+              ]
+            },
+            {
+              "id": "fme-0-2",
+              "title": "Frações algébricas",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Cálculo de MMC de polinômios",
+                "Simplificação de expressões racionais",
+                "Manipulação de frações compostas"
+              ]
+            },
+            {
+              "id": "fme-0-3",
+              "title": "Potenciação, radiciação e racionalização",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Propriedades de expoentes negativos",
+                "Propriedades de expoentes fracionários",
+                "Racionalização de denominadores"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fme-b2-vol2",
+          "title": "Vol. 2 – Logaritmos",
+          "tableRef": "Prioridade 1 – Imediata (6º Período)",
+          "stageId": "fme-s2",
+          "note": "Impacto direto: Princípios de Comunicações, Controle Clássico, Comunicações Digitais, Redes Ópticas, Comunicação Móvel e Instrumentação Eletrônica.",
+          "topics": [
+            {
+              "id": "fme-v2-1",
+              "title": "Função exponencial",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Comportamento assintótico de crescimento e decaimento",
+                "Decaimento e^(-at) na resposta transitória de circuitos e sistemas de controle"
+              ]
+            },
+            {
+              "id": "fme-v2-2",
+              "title": "Logaritmos e propriedades",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Propriedades de produto, quociente e potência",
+                "Mudança de base (trânsito fluido entre log10, ln e log2)"
+              ]
+            },
+            {
+              "id": "fme-v2-3",
+              "title": "Equações exponenciais e logarítmicas",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Decibéis (dB) e relação sinal-ruído (SNR)",
+                "Atenuação em fibra óptica e rádio",
+                "Diagramas de Bode (escala logarítmica)",
+                "Entropia e capacidade de canal"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fme-b2-vol3",
+          "title": "Vol. 3 – Trigonometria",
+          "tableRef": "Prioridade 1 – Imediata (6º Período)",
+          "stageId": "fme-s2",
+          "note": "Impacto direto: Princípios de Comunicações, Engenharia Eletromagnética, Controle Clássico, Cinemática dos Mecanismos e Computação Gráfica.",
+          "topics": [
+            {
+              "id": "fme-v3-1",
+              "title": "Ciclo trigonométrico e funções",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Conversão graus/radianos e redução ao 1º quadrante",
+                "Gráficos de sin, cos e tan",
+                "Amplitude, período e defasagem"
+              ]
+            },
+            {
+              "id": "fme-v3-2",
+              "title": "Identidades fundamentais e arcos compostos",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Adição e subtração de arcos",
+                "Arco duplo e arco metade (ex.: cos²x = (1 + cos 2x)/2)",
+                "Aplicação em potência de sinais e integrais"
+              ]
+            },
+            {
+              "id": "fme-v3-3",
+              "title": "Prostaférese",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Transformação de soma em produto",
+                "Transformação de produto em soma",
+                "Modulação e demodulação (AM, FM, PM) em Princípios de Comunicações"
+              ]
+            },
+            {
+              "id": "fme-v3-4",
+              "title": "Funções inversas e triângulos",
+              "classification": "Recomendado",
+              "subtopics": [
+                "arcsin, arccos e arctan (cálculo de fase em funções de transferência)",
+                "Lei dos Senos e Lei dos Cossenos (decomposição vetorial em Eletromagnetismo e Cinemática)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fme-b2-vol6",
+          "title": "Vol. 6 – Complexos, Polinômios e Equações",
+          "tableRef": "Prioridade 1 – Imediata (6º Período)",
+          "stageId": "fme-s2",
+          "note": "Impacto direto: Controle Clássico, Princípios de Comunicações e Comunicações Digitais.",
+          "topics": [
+            {
+              "id": "fme-v6-1",
+              "title": "Números complexos",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Operações na forma algébrica (a + bi), conjugado, módulo e argumento",
+                "Forma trigonométrica/polar",
+                "Fórmulas de De Moivre (potenciação e radiciação)",
+                "Base para fasores, impedâncias e análise no plano complexo (s e z)"
+              ]
+            },
+            {
+              "id": "fme-v6-2",
+              "title": "Polinômios",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Divisão euclidiana",
+                "Dispositivo prático de Briot-Ruffini",
+                "Teorema do Resto e Teorema de D'Alembert"
+              ]
+            },
+            {
+              "id": "fme-v6-3",
+              "title": "Equações algébricas",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Fatoração em fatores lineares e quadráticos (base para frações parciais em Laplace e Transformada Z)",
+                "Multiplicidade de raízes",
+                "Teorema das raízes complexas conjugadas e relações de Girard",
+                "Polos, zeros e estabilidade em Controle Clássico"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fme-b3-vol4",
+          "title": "Vol. 4 – Sequências, Matrizes, Determinantes e Sistemas",
+          "tableRef": "Prioridade 2 – Alta (7º e 8º Períodos)",
+          "stageId": "fme-s3",
+          "note": "Impacto direto: Computação Gráfica, Visão Computacional, Inteligência Artificial, Sistemas Inteligentes, Controle Moderno e Robótica (Optativas).",
+          "topics": [
+            {
+              "id": "fme-v4-1",
+              "title": "Sequências, PA e PG",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Notação de somatório",
+                "Soma de PG infinita (|q| < 1)",
+                "Aplicação em séries, sinais discretos e análise de algoritmos"
+              ]
+            },
+            {
+              "id": "fme-v4-2",
+              "title": "Matrizes e Determinantes",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Multiplicação matricial e transposta",
+                "Propriedades de determinantes",
+                "Condição de inversibilidade (det ≠ 0)"
+              ]
+            },
+            {
+              "id": "fme-v4-3",
+              "title": "Sistemas lineares",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Escalonamento (eliminação de Gauss)",
+                "Classificação de sistemas (SPD, SPI, SI)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fme-b3-vol5",
+          "title": "Vol. 5 – Combinatória e Probabilidade",
+          "tableRef": "Prioridade 2 – Alta (7º e 8º Períodos)",
+          "stageId": "fme-s3",
+          "note": "Impacto direto: Comunicações Digitais, Inteligência Artificial, Sistemas Inteligentes e Redes de Computadores Avançada.",
+          "topics": [
+            {
+              "id": "fme-v5-1",
+              "title": "Análise combinatória",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Princípio Fundamental da Contagem",
+                "Permutações, arranjos e combinações",
+                "Binômio de Newton"
+              ]
+            },
+            {
+              "id": "fme-v5-2",
+              "title": "Probabilidade e Teorema de Bayes",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Espaços amostrais, probabilidade condicional e independência",
+                "Teorema de Bayes (IA, Sistemas Inteligentes e detecção em Comunicações Digitais)"
+              ]
+            },
+            {
+              "id": "fme-v5-3",
+              "title": "Distribuição binomial",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Modelagem de taxa de erro de bit (BER)",
+                "Perda de pacotes em redes"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fme-b3-vol1",
+          "title": "Vol. 1 – Conjuntos e Funções",
+          "tableRef": "Prioridade 2 – Alta (Base Estrutural)",
+          "stageId": "fme-s3",
+          "note": "Impacto direto: Teoria da Computação e Compiladores, Controle Clássico e Inteligência Artificial.",
+          "topics": [
+            {
+              "id": "fme-v1-1",
+              "title": "Lógica e conjuntos",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Operações com conjuntos",
+                "Produto cartesiano e relações (base de Teoria da Computação e Compiladores)"
+              ]
+            },
+            {
+              "id": "fme-v1-2",
+              "title": "Funções",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Domínio e imagem",
+                "Injetividade, sobrejetividade e bijetividade",
+                "Função composta e função inversa"
+              ]
+            },
+            {
+              "id": "fme-v1-3",
+              "title": "Funções elementares e inequações",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Função afim e quadrática (estudo de sinal e vértice)",
+                "Função modular (normas, margens de erro, desigualdade triangular)",
+                "Inequações produto, quociente e modulares"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fme-b4-revisao",
+          "title": "Vols. 7, 8, 9, 10 e 11 – Revisão Seletiva e Consulta Sob Demanda",
+          "tableRef": "Prioridades 3 e 4",
+          "stageId": "fme-s4",
+          "note": "Use sob demanda conforme surgirem necessidades em Eletromagnetismo, Cinemática, Computação Gráfica, Controle e IA.",
+          "topics": [
+            {
+              "id": "fme-v8-1",
+              "title": "Vol. 8 – Limites, Derivadas e Noções de Integral (Revisão Seletiva)",
+              "classification": "Ordem Livre",
+              "subtopics": [
+                "Revisão mecânica rápida de limites no infinito",
+                "Regra da cadeia",
+                "Máximos e mínimos",
+                "Primitivas imediatas"
+              ]
+            },
+            {
+              "id": "fme-v7-1",
+              "title": "Vol. 7 – Geometria Analítica (Consulta Pontual)",
+              "classification": "Ordem Livre",
+              "subtopics": [
+                "Distância entre pontos",
+                "Equação e inclinação de retas e distância ponto-reta",
+                "Circunferência e reconhecimento de cônicas"
+              ]
+            },
+            {
+              "id": "fme-v9-1",
+              "title": "Vol. 9 – Geometria Plana (Consulta Pontual)",
+              "classification": "Ordem Livre",
+              "subtopics": [
+                "Semelhança de triângulos",
+                "Relações métricas no triângulo retângulo",
+                "Áreas básicas"
+              ]
+            },
+            {
+              "id": "fme-v10-1",
+              "title": "Vol. 10 – Geometria Espacial (Consulta Pontual)",
+              "classification": "Ordem Livre",
+              "subtopics": [
+                "Visualização espacial",
+                "Áreas superficiais e volumes de cilindros, cones e esferas",
+                "Base para integrais de superfície e volume em Engenharia Eletromagnética"
+              ]
+            },
+            {
+              "id": "fme-v11-1",
+              "title": "Vol. 11 – Mat. Financeira e Estatística (Dispensável)",
+              "classification": "Alternativa",
+              "subtopics": [
+                "Apenas revisão pontual de média, variância e desvio padrão (IA e Instrumentação)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fme-b5-alglin",
+          "title": "3.1 Álgebra Linear",
+          "tableRef": "Base de Engenharia",
+          "stageId": "fme-s5",
+          "note": "Impacto direto: Computação Gráfica, Visão Computacional, Inteligência Artificial, Sistemas Inteligentes, Processamento de Sinais, Controle Moderno e Robótica.",
+          "topics": [
+            {
+              "id": "fme-al-1",
+              "title": "Vetores em ℝⁿ e Geometria Vetorial",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Operações vetoriais, norma euclidiana, distância, produto interno (escalar), ângulo e desigualdade de Cauchy-Schwarz",
+                "Projeção ortogonal e produto vetorial em ℝ³ (normais em Computação Gráfica e campos em Eletromagnetismo)"
+              ]
+            },
+            {
+              "id": "fme-al-2",
+              "title": "Espaços e Subespaços Vetoriais",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Combinação linear, espaço gerado (span), independência linear, base e dimensão",
+                "Espaço coluna, espaço linha, espaço nulo (núcleo) e Teorema do Posto-Nulidade"
+              ]
+            },
+            {
+              "id": "fme-al-3",
+              "title": "Transformações Lineares",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Definição, núcleo (kernel), imagem e mudança de base",
+                "Transformações geométricas 2D/3D: escala, rotação, cisalhamento, reflexão e coordenadas homogêneas"
+              ]
+            },
+            {
+              "id": "fme-al-4",
+              "title": "Autovalores, Autovetores e Diagonalização",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Equação característica det(A - λI) = 0, autovalores e autoespaços",
+                "Diagonalização (A = PDP⁻¹) e matrizes simétricas (Teorema Espectral)",
+                "Estabilidade de sistemas dinâmicos e PCA"
+              ]
+            },
+            {
+              "id": "fme-al-5",
+              "title": "Ortogonalidade, Mínimos Quadrados e Decomposições",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Conjuntos ortogonais/ortonormais, matrizes ortogonais e Gram-Schmidt",
+                "Método dos Mínimos Quadrados (AᵀA x̂ = Aᵀb) para regressão linear e ajuste de curvas",
+                "Decomposições matriciais: LU, QR e SVD (Visão Computacional, compressão e recomendação)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fme-b6-calc1",
+          "title": "3.2 Cálculo Diferencial e Integral de Uma Variável (Cálculo 1)",
+          "tableRef": "Base de Engenharia",
+          "stageId": "fme-s6",
+          "note": "Impacto direto: Controle Clássico, Princípios de Comunicações, Inteligência Artificial, Cálculo Numérico Avançado e Análise de Algoritmos.",
+          "topics": [
+            {
+              "id": "fme-c1-1",
+              "title": "Limites e Continuidade",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Limites laterais, no infinito e infinitos (assíntotas horizontais e verticais)",
+                "Teorema do Confronto, limites fundamentais (sin x / x e (1 + 1/x)^x) e Regra de L'Hôpital",
+                "Teorema do Valor Inicial e Final em Controle Clássico e análise assintótica"
+              ]
+            },
+            {
+              "id": "fme-c1-2",
+              "title": "Derivadas e Regras de Derivação",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Interpretação geométrica (taxa de variação instantânea e reta tangente)",
+                "Regras do produto, quociente e regra da cadeia (pilar do backpropagation)",
+                "Derivação implícita e derivação logarítmica"
+              ]
+            },
+            {
+              "id": "fme-c1-3",
+              "title": "Aplicações da Derivada",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Taxas relacionadas, pontos críticos, teste da 1ª e 2ª derivadas, concavidade e inflexão",
+                "Problemas de otimização (máximos e mínimos) e aproximação linear / diferenciais"
+              ]
+            },
+            {
+              "id": "fme-c1-4",
+              "title": "Integrais Definidas e Indefinidas",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Somas de Riemann e Teorema Fundamental do Cálculo",
+                "Substituição simples, integração por partes (Fourier e Laplace), frações parciais e substituição trigonométrica",
+                "Integrais impróprias (convergência, transformadas integrais e distribuições contínuas)"
+              ]
+            },
+            {
+              "id": "fme-c1-5",
+              "title": "Séries Numéricas e Séries de Potências",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Critérios básicos de convergência (teste da razão e da comparação)",
+                "Séries de Taylor e Maclaurin: e^x, sin x, cos x, ln(1 + x) e 1/(1 - x)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fme-b7-calc2",
+          "title": "3.3 Cálculo Diferencial e Integral de Várias Variáveis (Cálculo 2)",
+          "tableRef": "Base de Engenharia",
+          "stageId": "fme-s7",
+          "note": "Impacto direto: Engenharia Eletromagnética, Inteligência Artificial (Otimização), Visão Computacional, Cinemática dos Mecanismos e Fenômenos de Transporte.",
+          "topics": [
+            {
+              "id": "fme-c2-1",
+              "title": "Funções de Várias Variáveis",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Domínio, curvas de nível e superfícies de nível",
+                "Visualização de superfícies quádricas (planos, esferas, paraboloides, cilindros)"
+              ]
+            },
+            {
+              "id": "fme-c2-2",
+              "title": "Diferenciação Multivariável",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Derivadas parciais de 1ª e 2ª ordem (Clairaut/Schwarz) e regra da cadeia multivariável",
+                "Vetor gradiente (∇f) e derivada direcional (base do Gradiente Descendente em ML)",
+                "Plano tangente e aproximação linear em várias variáveis"
+              ]
+            },
+            {
+              "id": "fme-c2-3",
+              "title": "Otimização Multivariável",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Pontos críticos, matriz Hessiana e classificação (mínimo local, máximo local e ponto de sela)",
+                "Multiplicadores de Lagrange (otimização com restrições)"
+              ]
+            },
+            {
+              "id": "fme-c2-4",
+              "title": "Integrais Múltiplas e Mudança de Coordenadas",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Integrais duplas e triplas (Teorema de Fubini e inversão da ordem de integração)",
+                "Mudança de variáveis com Jacobiano: coordenadas polares, cilíndricas e esféricas"
+              ]
+            },
+            {
+              "id": "fme-c2-5",
+              "title": "Cálculo Vetorial (Base das Equações de Maxwell)",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Campos vetoriais, campos conservativos e função potencial",
+                "Operadores diferenciais vetoriais: divergente (∇·F), rotacional (∇×F) e Laplaciano (∇²f)",
+                "Integrais de linha (trabalho e circulação) e integrais de superfície (fluxo de campo)",
+                "Teoremas integrais: Teorema de Green, Teorema de Stokes e Teorema da Divergência (Gauss)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fme-b8-edo",
+          "title": "3.4 Equações Diferenciais Ordinárias e Aplicações (EDO)",
+          "tableRef": "Base de Engenharia",
+          "stageId": "fme-s8",
+          "note": "Impacto direto: Controle Clássico, Automação Industrial, Princípios de Comunicações, Instrumentação Eletrônica, Robótica e Controle Moderno.",
+          "topics": [
+            {
+              "id": "fme-edo-1",
+              "title": "EDOs de 1ª Ordem",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Classificação (ordem, linearidade, homogeneidade) e Problemas de Valor Inicial (PVI)",
+                "Variáveis separáveis, equações lineares via fator integrante e equações exatas",
+                "Modelagem física: circuitos RC e RL, constante de tempo τ, resposta natural e forçada"
+              ]
+            },
+            {
+              "id": "fme-edo-2",
+              "title": "EDOs Lineares de 2ª Ordem e Ordem Superior (Coeficientes Constantes)",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Equação característica: raízes reais distintas (superamortecido), repetidas (criticamente amortecido) e complexas conjugadas (subamortecido)",
+                "Solução particular (resposta forçada): coeficientes a determinar e variação dos parâmetros",
+                "Interpretação de engenharia: frequência natural (ωn), fator de amortecimento (ζ) e ressonância (circuitos RLC e massa-mola-amortecedor)"
+              ]
+            },
+            {
+              "id": "fme-edo-3",
+              "title": "Transformada de Laplace (Pilar de Controle Clássico)",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Definição L{f(t)} = ∫₀^∞ e^(-st) f(t) dt e tabela de transformadas básicas",
+                "Propriedades operatórias: linearidade, derivadas/integrais, deslocamento na frequência e no tempo",
+                "Funções singulares: degrau unitário (Heaviside) e impulso unitário (Delta de Dirac)",
+                "Transformada inversa via frações parciais (polos simples, repetidos e complexos conjugados) e Teorema da Convolução",
+                "Conceito de Função de Transferência G(s) = Y(s)/U(s)"
+              ]
+            },
+            {
+              "id": "fme-edo-4",
+              "title": "Sistemas de EDOs e Séries de Fourier",
+              "classification": "Recomendado",
+              "subtopics": [
+                "Sistemas lineares de 1ª ordem na forma matricial ẋ = Ax + Bu (espaço de estados em Controle Moderno)",
+                "Séries de Fourier: expansão em senos, cossenos e forma exponencial complexa (análise espectral em Comunicações)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "antenas",
+      "slug": "antenas",
+      "name": "Antenas",
+      "shortTag": "ANTENAS",
+      "description": "Trilha de Antenas (Capítulos 1 e 2): tipos de antenas, mecanismos de radiação, distribuição de corrente, diagrama de radiação, diretividade, ganho, polarização, impedância, áreas equivalentes, equação de Friis, alcance radar e temperatura de antenas.",
+      "color": "#7E22CE",
+      "notes": [
+        "Referência principal: Capítulos 1 (Antenas) e 2 (Parâmetros Fundamentais de Antenas) — Constantine A. Balanis.",
+        "Conecte os parâmetros do Capítulo 2 (diagrama de radiação, diretividade, ganho, impedância e polarização) à revisão de ondas eletromagnéticas e linhas de transmissão da trilha Eletromagnetismo."
+      ],
+      "stages": [
+        {
+          "id": "ant-s1",
+          "order": 1,
+          "title": "Cap. 1 — Antenas e Radiação"
+        },
+        {
+          "id": "ant-s2",
+          "order": 2,
+          "title": "Cap. 2 — Diagrama e Potência"
+        },
+        {
+          "id": "ant-s3",
+          "order": 3,
+          "title": "Cap. 2 — Diretividade, Ganho e Banda"
+        },
+        {
+          "id": "ant-s4",
+          "order": 4,
+          "title": "Cap. 2 — Polarização, Impedância e Áreas"
+        },
+        {
+          "id": "ant-s5",
+          "order": 5,
+          "title": "Cap. 2 — Friis, Radar e Ruído",
+          "highlight": true
+        }
+      ],
+      "blocks": [
+        {
+          "id": "ant-b1-cap1",
+          "title": "Capítulo 1 — Antenas",
+          "tableRef": "Cap. 1",
+          "stageId": "ant-s1",
+          "topics": [
+            {
+              "id": "ant-1-1",
+              "title": "1.1 Introdução",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "ant-1-2",
+              "title": "1.2 Tipos de Antenas",
+              "classification": "Recomendado",
+              "subtopics": [
+                "1.2.1 Antenas Filamentares",
+                "1.2.2 Antenas de Abertura",
+                "1.2.3 Antenas de Microfita",
+                "1.2.4 Conjuntos de Antenas",
+                "1.2.5 Antenas Refletoras",
+                "1.2.6 Antenas-Lente"
+              ]
+            },
+            {
+              "id": "ant-1-3",
+              "title": "1.3 Mecanismo de Radiação",
+              "classification": "Recomendado",
+              "subtopics": [
+                "1.3.1 Fio Simples",
+                "1.3.2 Dois Fios",
+                "1.3.3 Dipolo",
+                "1.3.4 Animação em Computador – Visualização de Problemas de Radiação"
+              ]
+            },
+            {
+              "id": "ant-1-4",
+              "title": "1.4 Distribuição de Corrente em uma Antena Filamentar Delgada",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "ant-1-5",
+              "title": "1.5 Progresso Histórico",
+              "classification": "Ordem Livre",
+              "subtopics": [
+                "1.5.1 Elementos de Antenas",
+                "1.5.2 Métodos de Análise",
+                "1.5.3 Alguns Desafios Futuros"
+              ]
+            },
+            {
+              "id": "ant-1-6",
+              "title": "1.6 Multimídia",
+              "classification": "Ordem Livre"
+            }
+          ]
+        },
+        {
+          "id": "ant-b2-diagrama",
+          "title": "Capítulo 2 — Diagrama de Radiação e Potência",
+          "tableRef": "Cap. 2 (2.1–2.5)",
+          "stageId": "ant-s2",
+          "topics": [
+            {
+              "id": "ant-2-1",
+              "title": "2.1 Introdução",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "ant-2-2",
+              "title": "2.2 Diagrama de Radiação",
+              "classification": "Recomendado",
+              "subtopics": [
+                "2.2.1 Lóbulos do Diagrama de Radiação",
+                "2.2.2 Diagramas Isotrópicos, Direcionais e Omnidirecionais",
+                "2.2.3 Diagramas Principais",
+                "2.2.4 Regiões de Campo",
+                "2.2.5 Radiano e Esterradiano"
+              ]
+            },
+            {
+              "id": "ant-2-3",
+              "title": "2.3 Densidade de Potência Radiada",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "ant-2-4",
+              "title": "2.4 Intensidade de Radiação",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "ant-2-5",
+              "title": "2.5 Largura de Feixe",
+              "classification": "Recomendado"
+            }
+          ]
+        },
+        {
+          "id": "ant-b3-diretividade",
+          "title": "Capítulo 2 — Diretividade, Ganho e Largura de Banda",
+          "tableRef": "Cap. 2 (2.6–2.11)",
+          "stageId": "ant-s3",
+          "topics": [
+            {
+              "id": "ant-2-6",
+              "title": "2.6 Diretividade",
+              "classification": "Recomendado",
+              "subtopics": [
+                "2.6.1 Diagramas Direcionais",
+                "2.6.2 Diagramas Omnidirecionais"
+              ]
+            },
+            {
+              "id": "ant-2-7",
+              "title": "2.7 Técnicas Numéricas",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "ant-2-8",
+              "title": "2.8 Eficiência de Antenas",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "ant-2-9",
+              "title": "2.9 Ganho",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "ant-2-10",
+              "title": "2.10 Eficiência de Feixe",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "ant-2-11",
+              "title": "2.11 Largura de Banda",
+              "classification": "Recomendado"
+            }
+          ]
+        },
+        {
+          "id": "ant-b4-polarizacao",
+          "title": "Capítulo 2 — Polarização, Impedância e Áreas Equivalentes",
+          "tableRef": "Cap. 2 (2.12–2.16)",
+          "stageId": "ant-s4",
+          "topics": [
+            {
+              "id": "ant-2-12",
+              "title": "2.12 Polarização",
+              "classification": "Recomendado",
+              "subtopics": [
+                "2.12.1 Polarizações Linear, Circular e Elíptica",
+                "2.12.2 Fator de Perda e Eficiência de Polarização"
+              ]
+            },
+            {
+              "id": "ant-2-13",
+              "title": "2.13 Impedância de Entrada",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "ant-2-14",
+              "title": "2.14 Eficiência de Radiação de Antenas",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "ant-2-15",
+              "title": "2.15 Comprimento Vetorial Efetivo e Áreas Equivalentes de Antenas",
+              "classification": "Recomendado",
+              "subtopics": [
+                "2.15.1 Comprimento Vetorial Equivalente",
+                "2.15.2 Áreas Equivalentes de Antenas"
+              ]
+            },
+            {
+              "id": "ant-2-16",
+              "title": "2.16 Diretividade Máxima e Máxima Área Efetiva",
+              "classification": "Recomendado"
+            }
+          ]
+        },
+        {
+          "id": "ant-b5-friis",
+          "title": "Capítulo 2 — Friis, Alcance Radar e Temperatura de Antenas",
+          "tableRef": "Cap. 2 (2.17–2.19)",
+          "stageId": "ant-s5",
+          "topics": [
+            {
+              "id": "ant-2-17",
+              "title": "2.17 Equação de Transmissão de Friis e Equação de Alcance Radar",
+              "classification": "Recomendado",
+              "subtopics": [
+                "2.17.1 Equação de Transmissão de Friis",
+                "2.17.2 Equação de Alcance Radar",
+                "2.17.3 Seção Reta Radar de Antenas"
+              ]
+            },
+            {
+              "id": "ant-2-18",
+              "title": "2.18 Temperatura de Antenas",
+              "classification": "Recomendado"
+            },
+            {
+              "id": "ant-2-19",
+              "title": "2.19 Multimídia",
+              "classification": "Ordem Livre"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1,4 +1,5 @@
 import type { Classification, RoadmapTrack } from './roadmap';
+import type { CoursesDataState } from './course';
 
 export type TopicStatus = 'pending' | 'studying' | 'completed' | 'review';
 
@@ -69,6 +70,7 @@ export interface AppState {
   activity: Record<string, DailyActivity>;
   tasks: StudyTask[];
   customTracks: RoadmapTrack[];
+  coursesData?: CoursesDataState;
   lastManualBackupAt?: string;
   lastModifiedAt: string;
 }

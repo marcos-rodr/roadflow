@@ -1,5 +1,5 @@
 import React from 'react';
-import { Activity, Home, Map, Search, User } from 'lucide-react';
+import { Activity, GraduationCap, Home, Map, User } from 'lucide-react';
 import type { NavTab } from './LeftSidebar';
 
 interface MobileNavProps {
@@ -11,7 +11,6 @@ interface MobileNavProps {
 export const MobileNav: React.FC<MobileNavProps> = ({
   activeTab,
   onSelectTab,
-  onFocusSearch,
 }) => {
   const items: { id: string; label: string; icon: React.ReactNode; onClick: () => void; active: boolean }[] = [
     {
@@ -29,21 +28,18 @@ export const MobileNav: React.FC<MobileNavProps> = ({
       active: activeTab === 'tracks',
     },
     {
+      id: 'courses',
+      label: 'Cursos',
+      icon: <GraduationCap className="w-5 h-5" />,
+      onClick: () => onSelectTab('courses'),
+      active: activeTab === 'courses',
+    },
+    {
       id: 'progress',
       label: 'Progresso',
       icon: <Activity className="w-5 h-5" />,
       onClick: () => onSelectTab('progress'),
       active: activeTab === 'progress',
-    },
-    {
-      id: 'search',
-      label: 'Busca',
-      icon: <Search className="w-5 h-5" />,
-      onClick: () => {
-        onSelectTab('dashboard');
-        onFocusSearch();
-      },
-      active: false,
     },
     {
       id: 'profile',

@@ -27,13 +27,13 @@ start "" "http://localhost:%PORT%"
 
 where py >nul 2>nul
 if %errorlevel%==0 (
-    py -m http.server %PORT% --directory dist --bind 0.0.0.0
+    py server.py %PORT%
     goto :eof
 )
 
 where python >nul 2>nul
 if %errorlevel%==0 (
-    python -m http.server %PORT% --directory dist --bind 0.0.0.0
+    python server.py %PORT%
     goto :eof
 )
 

@@ -1,12 +1,15 @@
 import React, { useRef, useState } from 'react';
 import { Menu, Search, SlidersHorizontal, X } from 'lucide-react';
 import { AppProvider, useApp } from './context/AppContext';
+import { CourseProvider, useCourses } from './context/CourseContext';
 import type { RoadmapTopic, RoadmapTrack } from './types/roadmap';
 import { LeftSidebar, type NavTab } from './components/LeftSidebar';
 import { RightSidebar } from './components/RightSidebar';
 import { MobileNav } from './components/MobileNav';
 import { DashboardView } from './components/DashboardView';
 import { TracksView } from './components/TracksView';
+import { CoursesView } from './components/courses/CoursesView';
+import { GlobalAudioBar } from './components/courses/GlobalAudioBar';
 import { ProgressView } from './components/ProgressView';
 import { TasksView } from './components/TasksView';
 import { NotesView } from './components/NotesView';
@@ -17,6 +20,7 @@ import { SparkleLogo } from './components/ui/SparkleLogo';
 
 const MainShell: React.FC = () => {
   const { loaded, allTracks } = useApp();
+  const { setActiveCourseId, audioState } = useCourses();
   const [activeTab, setActiveTab] = useState<NavTab>('dashboard');
   const [selectedTrackId, setSelectedTrackId] = useState<string>('frontend');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -41,6 +45,13 @@ const MainShell: React.FC = () => {
     setActiveTab('tracks');
   };
 
+  const handleOpenCourse = (courseId: string) => {
+    setActiveCourseId(courseId);
+    setActiveTab('courses');
+  };
+
+  const hasAudioBar = audioState.queue.length > 0 && audioState.currentIndex >= 0;
+
   if (!loaded) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-canvas dark:bg-[#0F0D15]">
@@ -53,12 +64,17 @@ const MainShell: React.FC = () => {
   }
 
   return (
-    <div className="min-h-screen bg-canvas dark:bg-[#0F0D15] text-[#111827] dark:text-slate-100 flex flex-col lg:flex-row pb-16 md:pb-0">
+    <div
+      className={`min-h-screen bg-canvas dark:bg-[#0F0D15] text-[#111827] dark:text-slate-100 flex flex-col lg:flex-row ${
+        hasAudioBar ? 'pb-36 md:pb-24' : 'pb-16 md:pb-0'
+      }`}
+    >
       {/* Left Sidebar */}
       <LeftSidebar
         activeTab={activeTab}
         onSelectTab={setActiveTab}
         onSelectTrack={handleOpenTrack}
+        onSelectCourse={handleOpenCourse}
         mobileOpen={mobileMenuOpen}
         onCloseMobile={() => setMobileMenuOpen(false)}
       />
@@ -86,7 +102,11 @@ const MainShell: React.FC = () => {
                   type="text"
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder="Buscar tópico, tecnologia, comando ou recurso..."
+                  placeholder={
+                    activeTab === 'courses'
+                      ? 'Buscar etapa, módulo, aula, PDF ou áudio no curso...'
+                      : 'Buscar tópico, tecnologia, comando ou recurso...'
+                  }
                   className="w-full pl-11 pr-10 py-3 rounded-2xl bg-white dark:bg-[#171422] border border-borderSubtle dark:border-slate-800 shadow-card text-sm text-[#111827] dark:text-white placeholder:text-[#9CA3AF] focus:outline-none focus:ring-2 focus:ring-brand-500/30"
                 />
                 {searchQuery && (
@@ -169,6 +189,7 @@ const MainShell: React.FC = () => {
               filterStatus={filterStatus}
               onOpenTopic={setActiveTopic}
               onOpenTrack={handleOpenTrack}
+              onOpenCourse={handleOpenCourse}
             />
           )}
 
@@ -183,6 +204,8 @@ const MainShell: React.FC = () => {
             />
           )}
 
+          {activeTab === 'courses' && <CoursesView searchQuery={searchQuery} />}
+
           {activeTab === 'progress' && <ProgressView />}
 
           {activeTab === 'tasks' && <TasksView onOpenTopic={setActiveTopic} />}
@@ -196,14 +219,19 @@ const MainShell: React.FC = () => {
           )}
         </main>
 
-        {/* Right Sidebar */}
-        <RightSidebar
-          onOpenTrack={handleOpenTrack}
-          onSeeAllTracks={() => setActiveTab('tracks')}
-          onOpenBackup={() => setActiveTab('backup')}
-          onOpenTimerModal={() => setShowTimerModal(true)}
-        />
+        {/* Right Sidebar (hidden on courses tab for full player / Dual PDF+Audio width) */}
+        {activeTab !== 'courses' && (
+          <RightSidebar
+            onOpenTrack={handleOpenTrack}
+            onSeeAllTracks={() => setActiveTab('tracks')}
+            onOpenBackup={() => setActiveTab('backup')}
+            onOpenTimerModal={() => setShowTimerModal(true)}
+          />
+        )}
       </div>
+
+      {/* Global Persistent Audio Player */}
+      <GlobalAudioBar />
 
       {/* Mobile Bottom Nav */}
       <MobileNav
@@ -231,7 +259,9 @@ const MainShell: React.FC = () => {
 export function App() {
   return (
     <AppProvider>
-      <MainShell />
+      <CourseProvider>
+        <MainShell />
+      </CourseProvider>
     </AppProvider>
   );
 }

@@ -9,3 +9,10 @@ dist-standalone/
 *.log
 .DS_Store
 Thumbs.db
+
+# Local persisted course folder paths
+.roadflow-courses.json
+
+# Python cache
+__pycache__/
+*.py[cod]

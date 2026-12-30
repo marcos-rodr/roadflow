@@ -1,5 +1,6 @@
 import { openDB, type IDBPDatabase } from 'idb';
 import type { AppState, BackupSnapshot } from '../types/state';
+import { createInitialCoursesData } from '../types/course';
 
 const DB_NAME = 'roadflow-db';
 const DB_VERSION = 1;
@@ -23,6 +24,7 @@ export function createInitialState(): AppState {
     activity: {},
     tasks: [],
     customTracks: [],
+    coursesData: createInitialCoursesData(),
     lastModifiedAt: new Date().toISOString(),
   };
 }

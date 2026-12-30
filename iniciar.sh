@@ -29,7 +29,7 @@ if command -v xdg-open >/dev/null 2>&1; then
 fi
 
 if command -v python3 >/dev/null 2>&1; then
-  exec python3 -m http.server "${PORT}" --directory dist --bind 0.0.0.0
+  exec python3 server.py "${PORT}"
 elif command -v npx >/dev/null 2>&1; then
   exec npx serve -s dist -l "${PORT}"
 else

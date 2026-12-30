@@ -2,6 +2,7 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 import { viteSingleFile } from 'vite-plugin-singlefile';
+import { localCoursesDevPlugin } from './vite-local-courses.mjs';
 
 export default defineConfig(({ mode }) => {
   const isStandalone = mode === 'standalone';
@@ -10,6 +11,7 @@ export default defineConfig(({ mode }) => {
     base: isStandalone ? './' : '/',
     plugins: [
       react(),
+      localCoursesDevPlugin(),
       ...(isStandalone
         ? [viteSingleFile()]
         : [
@@ -41,6 +43,7 @@ export default defineConfig(({ mode }) => {
               workbox: {
                 globPatterns: ['**/*.{js,css,html,ico,png,svg,json}'],
                 maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
+                navigateFallbackDenylist: [/^\/api\//],
               },
             }),
           ]),

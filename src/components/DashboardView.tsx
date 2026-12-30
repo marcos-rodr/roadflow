@@ -4,11 +4,13 @@ import {
   Check,
   ChevronLeft,
   ChevronRight,
+  GraduationCap,
   Layers,
   MoreVertical,
   Play,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
+import { useCourses } from '../context/CourseContext';
 import type { RoadmapTopic, RoadmapTrack } from '../types/roadmap';
 import { HeatmapCard } from './HeatmapCard';
 import { ClassificationBadge, ResourceTypeBadge, TrackTagPill } from './ui/Badges';
@@ -26,6 +28,7 @@ interface DashboardViewProps {
   filterStatus: string;
   onOpenTopic: (ref: SelectedTopicRef) => void;
   onOpenTrack: (trackId: string) => void;
+  onOpenCourse?: (courseId: string) => void;
 }
 
 export const DashboardView: React.FC<DashboardViewProps> = ({
@@ -35,8 +38,10 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
   filterStatus,
   onOpenTopic,
   onOpenTrack,
+  onOpenCourse,
 }) => {
   const { allTracks, getTopicProgress, setTopicStatus, togglePinTopic, getTrackStats } = useApp();
+  const { courses, getCourseMetrics } = useCourses();
   const carouselRef = useRef<HTMLDivElement>(null);
 
   // Flatten all topics for filtering and suggestions
@@ -232,6 +237,57 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
           );
         })}
       </div>
+
+      {/* Local Courses Quick Summary (if connected) */}
+      {courses.length > 0 && (
+        <div className="space-y-3">
+          <div className="flex items-center justify-between">
+            <h2 className="text-base font-bold text-[#111827] dark:text-white flex items-center gap-2">
+              <GraduationCap className="w-4 h-4 text-brand-600" /> Cursos Locais
+            </h2>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            {courses.map((course) => {
+              const cm = getCourseMetrics(course);
+              const hrs = Math.floor(cm.totalMinutes / 60);
+              const mins = cm.totalMinutes % 60;
+              return (
+                <div
+                  key={course.id}
+                  onClick={() => onOpenCourse?.(course.id)}
+                  className="cursor-pointer bg-white dark:bg-[#171422] rounded-2xl p-4 shadow-card border border-borderSubtle dark:border-slate-800/80 hover:shadow-cardHover hover:border-brand-300 transition-all space-y-3"
+                >
+                  <div className="flex items-center justify-between gap-3">
+                    <div className="flex items-center gap-3 min-w-0">
+                      <div className="w-10 h-10 rounded-xl bg-brand-100 dark:bg-brand-900/40 text-brand-700 dark:text-brand-300 flex items-center justify-center shrink-0">
+                        <GraduationCap className="w-5 h-5" />
+                      </div>
+                      <div className="min-w-0">
+                        <p className="text-sm font-bold text-[#111827] dark:text-white truncate">
+                          {course.name}
+                        </p>
+                        <p className="text-xs text-[#6B7280] dark:text-slate-400">
+                          {cm.completedLessons}/{cm.totalLessons} aulas ·{' '}
+                          {hrs > 0 ? `${hrs}h ${mins}m` : `${mins}m`} · {cm.weeklyVelocity}/sem
+                        </p>
+                      </div>
+                    </div>
+                    <span className="text-sm font-extrabold text-brand-600 dark:text-brand-300 shrink-0">
+                      {cm.percent}%
+                    </span>
+                  </div>
+                  <div className="w-full h-1.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+                    <div
+                      className="h-full rounded-full bg-brand-600 transition-all"
+                      style={{ width: `${cm.percent}%` }}
+                    />
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      )}
 
       {/* Continuar Estudando Carousel */}
       <div>

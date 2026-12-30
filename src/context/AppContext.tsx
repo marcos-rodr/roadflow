@@ -1,6 +1,7 @@
 import React, { createContext, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import rawRoadmaps from '../data/roadmaps.json';
 import type { Classification, RoadmapsData, RoadmapTopic, RoadmapTrack } from '../types/roadmap';
+import { createInitialCoursesData, type CoursesDataState } from '../types/course';
 import type {
   AppState,
   BackupSnapshot,
@@ -21,6 +22,7 @@ import {
 } from '../db/storage';
 import { calculateStreaks, getLastNDays, getTodayKey } from '../utils/date';
 import { exportBackupJson, mergeAppStates } from '../utils/export';
+import { applyPendingCourseSeeds } from '../data/cimvInitialProgress';
 
 const baseRoadmaps = rawRoadmaps as RoadmapsData;
 
@@ -79,6 +81,7 @@ interface AppContextValue {
   setTheme: (themeId: ThemeId) => void;
   addCustomTrack: (track: RoadmapTrack) => void;
   addCustomTopic: (trackId: string, blockId: string, topic: RoadmapTopic) => void;
+  updateCoursesData: (updater: (prev: CoursesDataState) => CoursesDataState) => void;
   triggerManualBackup: () => void;
   applyImportedBackup: (incoming: AppState, mode: 'replace' | 'merge') => Promise<void>;
   restoreFromSnapshot: (snapshot: BackupSnapshot) => Promise<void>;
@@ -120,7 +123,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   useEffect(() => {
     (async () => {
       const [initial, snaps] = await Promise.all([loadAppState(), listSnapshots()]);
-      setState(initial);
+      setState(applyPendingCourseSeeds(initial));
       setSnapshots(snaps);
       setLoaded(true);
     })();
@@ -393,9 +396,9 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const applyImportedBackup = async (incoming: AppState, mode: 'replace' | 'merge') => {
     await createSnapshot('Antes de importar backup', state);
     if (mode === 'replace') {
-      setState(incoming);
+      setState(applyPendingCourseSeeds(incoming));
     } else {
-      setState((prev) => mergeAppStates(prev, incoming));
+      setState((prev) => applyPendingCourseSeeds(mergeAppStates(prev, incoming)));
     }
     await refreshSnapshots();
   };
@@ -528,6 +531,15 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     resetTimer();
   };
 
+  const updateCoursesData = (updater: (prev: CoursesDataState) => CoursesDataState) => {
+    setState((prev) =>
+      applyPendingCourseSeeds({
+        ...prev,
+        coursesData: updater(prev.coursesData || createInitialCoursesData()),
+      })
+    );
+  };
+
   return (
     <AppContext.Provider
       value={{
@@ -549,6 +561,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         setTheme,
         addCustomTrack,
         addCustomTopic,
+        updateCoursesData,
         triggerManualBackup,
         applyImportedBackup,
         restoreFromSnapshot,
